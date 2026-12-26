@@ -1,0 +1,37 @@
+\documentclass[11pt,openany]{book}
+\usepackage[langue=fr]{bookforge}
+\def\Edition{FR}
+\def\BookName{Premiers pas}
+\input{welcome.tex}
+\begin{document}
+\BeginGuide
+\GuideTitle{VOTRE PREMIER PROJET}{Détourer une personne}
+Gardez la personne et retirez le décor. Vous pourrez ensuite poser le portrait sur le fond de votre choix.
+\Compare{0}{1}{Photo de départ}{Portrait détouré}
+\GuideStep{1}{Ouvrez FAUJA}
+Ouvrez \Control{Installer-FAUJA.exe} et choisissez \Control{Français}. Pour regarder la vidéo avant l’installation, cliquez sur \Control{Voir la démo}, puis sur \Control{Retour aux options}. Cochez \Control{IDE FAUJA} et \Control{MediaPipe Pose}. Lisez les licences, acceptez celle du moteur gratuit et cliquez sur \Control{Installer}, puis sur \Control{Ouvrir FAUJA}. Par la suite, \Control{FAUJA.exe} ouvre l’éditeur.
+\GuideStep{2}{Choisissez une photo}
+Dans le menu \Control{Scripts}, cliquez sur \Control{Détourer une personne…} et ouvrez une photo de votre ordinateur. Vous pouvez aussi choisir \Control{Essayer avec le portrait fourni}.
+\vfill
+\Tip{Pour un premier essai}{Choisissez une personne seule, bien éclairée, avec des épaules visibles et un fond qui contraste avec les vêtements.}
+\newpage
+\GuideTitle{DANS L’ÉDITEUR}{Lancez le détourage}
+\GuideStep{3}{Vérifiez votre choix}
+FAUJA prépare quelques lignes pour vous. Le nom de votre photo apparaîtra à la place de \texttt{photo.jpg}. Pour ce premier essai, gardez les lignes proposées.
+\ScriptDiagram{Ce que l’on garde}{Votre photo}{La première personne}{EXTRAIRE}{PERSONNE}
+\GuideStep{4}{Appuyez sur F5 ou cliquez sur Exécuter}
+Pour repérer la personne, FAUJA utilise \textbf{MediaPipe Pose}. Si cet outil manque, FAUJA vous propose de l’installer. Vous pouvez accepter ou reporter le détourage. Votre photo reste sur votre ordinateur.
+
+Conservez \Control{Installer-FAUJA.exe} pour ajouter les extensions hors ligne. Pour les retrouver, ouvrez le menu \Control{Scripts} et choisissez \Control{Extensions…}
+\vfill
+\Tip{Plusieurs personnes sur la photo ?}{FAUJA compte les personnes repérées de gauche à droite. Pour essayer la deuxième, remplacez le 1 de \texttt{.INDEX} par 2 puis relancez le détourage.}
+\newpage
+\GuideTitle{VOTRE RÉSULTAT}{Gardez votre portrait}
+\GuideStep{5}{Comparez les deux images}
+Une fenêtre s’ouvre après le détourage. Comparez les cheveux et les épaules avec la photo d’origine. Si le contour est incomplet, essayez une photo au fond plus uni. Ici, le damier représente la transparence.
+\Compare{1}{2}{Fond transparent}{Exemple de nouveau fond}
+\GuideStep{6}{Enregistrez une copie}
+Cliquez sur \Control{Enregistrer le PNG}. Choisissez un dossier et un nom facile à retrouver, par exemple \texttt{portrait.png}. Ouvrez la copie pour vérifier le résultat. Certaines applications affichent la transparence en blanc.
+\vfill
+\Tip{Envie d’un autre décor ?}{Gardez votre PNG transparent. Dans l’éditeur, ouvrez \textbf{Scripts}, puis \textbf{Choisir un fond…} et sélectionnez une image. Vérifiez la ligne \texttt{.ARRIERE\_PLAN}, appuyez sur \textbf{F5} et enregistrez le résultat sous un autre nom.}
+\end{document}

@@ -1,0 +1,29 @@
+name: Improvement · Amélioration
+description: Propose a use case or a documentation change · Décrire un besoin
+title: "[Idea] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do? · Quel est votre objectif ?
+      description: Describe the task and the obstacle. Décrivez la tâche et la difficulté rencontrée.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example and desired result · Exemple et résultat souhaité
+      description: Use fictional input. Utilisez des données fictives.
+    validations:
+      required: true
+  - type: checkboxes
+    id: area
+    attributes:
+      label: Affected areas · Périmètre
+      options:
+        - label: FAUJA scripts
+        - label: Editor · Éditeur
+        - label: Extension
+        - label: Translation · Traduction
+        - label: Documentation
+        - label: Distribution

@@ -1,0 +1,59 @@
+FAUJA Community Edition · Windows x64
+Informations de distribution / Distribution information
+
+FAUJA et IDE — MPL 2.0
+Le code Python installé est consultable dans src. Les lanceurs et leur
+procédure de construction sont dans licenses/source. Le texte MPL se trouve
+dans LICENSE et son périmètre dans licenses/FAUJA-scope.txt. Le dépôt
+https://github.com/JulienFAUJA/FAUJA-Community fournit les sources de
+la version indiquée dans l’éditeur. Le moteur propriétaire est distinct.
+
+FAUJA and IDE — MPL 2.0
+See src for the installed Python code and licenses/source for launcher
+sources and build instructions. See LICENSE and licenses/FAUJA-scope.txt.
+The matching source release is available from the project above once
+published. The proprietary runtime has its own license below.
+
+Qt, PySide6 et Shiboken 6.12.0 — GNU LGPL v3
+Copyright The Qt Company Ltd. and other contributors.
+Ces bibliothèques dynamiques sont utilisées sans modification. Les textes
+LGPL et GPL figurent ici. Pour remplacer une bibliothèque, fermez FAUJA,
+sauvegardez runtime/packages/PySide6 et shiboken6, placez votre version
+compatible dans ces dossiers et relancez FAUJA. Le lanceur ne vérifie pas
+la signature de vos bibliothèques après installation. La licence du moteur
+n’interdit ni cette opération ni le débogage de ces modifications.
+La version Windows est accompagnée de FAUJA-Qt-Sources-6.12.0.zip, proposé
+gratuitement au même endroit que l’installateur. Les adresses officielles
+et les empreintes des sources se trouvent également en fin de fichier.
+
+Qt, PySide6 and Shiboken 6.12.0 — GNU LGPL v3
+These unmodified, dynamically linked libraries can be replaced. See the
+LGPL and GPL texts here. Close FAUJA, back up runtime/packages/PySide6
+and shiboken6, replace the libraries with compatible builds and restart.
+The runtime license permits replacement and reverse engineering to debug
+these changes. Obtain FAUJA-Qt-Sources-6.12.0.zip free of charge alongside
+the installer. Official source links and checksums also appear below.
+https://github.com/JulienFAUJA/FAUJA-Community/releases
+
+Autres composants / Other components
+Python 3.14.5 and Microsoft runtime terms — runtime/LICENSE.txt.
+Python is bundled with a reduced standard library and an isolated path.
+Keep the Microsoft notices intact. Use the Microsoft components only on
+Microsoft platforms. Do not imply Microsoft endorsement or distribute
+these components as part of malicious, deceptive or unlawful programs.
+Conservez ces mentions et respectez les conditions de runtime/LICENSE.txt.
+Les composants Microsoft sont réservés aux plateformes Microsoft. Aucune
+approbation de Microsoft ne peut être présumée. Tout usage malveillant,
+trompeur ou illicite de ces composants est exclu.
+
+See qt-attributions.txt for Qt third-party acknowledgments.
+Pillow, TOMLKit, NumPy, OpenCV, MediaPipe and their dependencies retain their
+own license and attribution files in runtime/packages and the optional
+packages directory next to app. See the adjacent Orbitron-OFL.txt for
+the font and guides/CREDITS.txt for the demonstration. MediaPipe Pose
+uses pose_landmarker_full.task under Apache 2.0. Input images are
+processed locally. MediaPipe may send usage and performance metrics
+to Google. See the MediaPipe NOTICE and https://policies.google.com/privacy
+Les images sont traitées localement. MediaPipe peut transmettre à Google
+des mesures de performance et d’utilisation. Voir sa notice de confidentialité.
+Les licences tierces s’appliquent séparément à leurs composants.

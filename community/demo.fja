@@ -1,0 +1,10 @@
+# Simulation only. Do not execute this example in the desktop edition.
+# Simulation uniquement. Ne pas exécuter dans l'édition de bureau.
+WRITE:
+    .FILEPATH: "draft.txt"
+    .TEXT: "First draft"
+MOVE:
+    .SOURCE: "draft.txt"
+    .DESTINATION: "report.txt"
+DELETE:
+    .FILEPATH: "report.txt"

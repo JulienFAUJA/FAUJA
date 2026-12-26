@@ -1,0 +1,275 @@
+Accepte les valeurs différentes de celle indiquée.	Retain unequal values.
+Accepte les valeurs égales à celle indiquée.	Retain equal values.
+Actif.	Active state.
+Adresse HTTP ou HTTPS de la page.	HTTP or HTTPS address of the page.
+Adresse HTTP ou HTTPS du service à tester.	HTTP or HTTPS address of the service to test.
+Adresse IP ou nom du serveur FTP.	FTP server IP address or host name.
+Adresse du résolveur DNS à interroger.	Address of the DNS resolver.
+Affecte une valeur dans le contenu structuré.	Set a value in structured content.
+Afficher l’identifiant et le nom du processus associé.	Show the associated process ID and name.
+Ajoute du contenu à la fin sans remplacer le contenu déjà présent.	Append to existing content.
+Ajoute une annotation visuelle à l'image.	Draw an annotation on the image.
+Alors.	Action when the condition holds.
+Angle genou gauche.	Left knee angle.
+Au moins une condition doit être vraie Nested groups reuse TEST, ALL, ANY and NOT.	At least one condition must hold. Nested groups reuse TEST, ALL, ANY and NOT.
+Audio candidat.	Candidate audio.
+Autoriser le remplacement de la cible, NON par défaut.	Allow replacing the target. Default is NON.
+Bloc répété pour chaque élément.	Block repeated for each item.
+Cache.	Cache.
+Calque de landmarks fourni par BodyPoseReco.	BodyPoseReco landmark layer.
+Candidat.	Candidate.
+Catégorie à lister.	Category to list.
+Champ à lire, FILEPATH par défaut.	Field to read. Default is FILEPATH.
+Chemin de destination du renommage distant.	Remote destination path after renaming.
+Chemin de la base SQLite où écrire les résultats de la capture.	SQLite database path for the capture results.
+Chemin du fichier de capture à analyser.	Capture file to analyze.
+Chemin du fichier sur le poste.	Local file path.
+Chemin sur le serveur FTP.	Path on the FTP server.
+Cherche une méthode dans la classe Python en appliquant les critères imbriqués à sa signature.	Search class methods by applying nested criteria to their Python signatures.
+Choisissez un seul sélecteur. Avec CHAMPS, placez l’opérateur sous la propriété choisie. Avec CHAMP, placez un seul opérateur au même niveau.	Select one field. With FIELDS, nest the operator under the property. With FIELD, add one operator at the same level.
+Choisit la propriété à comparer : placez son opérateur sous le nom de la propriété.	Choose a property and nest its comparison operator inside.
+Classe Python à instancier.	Python class to instantiate.
+Client à choisir parmi les fournisseurs VPN disponibles.	Client from the available VPN providers.
+Code de réponse HTTP attendu.	Expected HTTP status code.
+Compare la date de création du fichier lorsqu’elle est disponible, sous la forme textuelle ISO AAAA-MM-JJTHH:MM:SS.	Compare the file creation time when available, in ISO format YYYY-MM-DDTHH:MM:SS.
+Compare la taille du fichier. Un entier sans unité représente un nombre d'octets.	Compare file sizes. A unitless integer represents bytes.
+Compare le produit de la largeur et de la hauteur de l'image.	Compare image width times height.
+Compare le texte à une expression régulière.	Match text against a regular expression.
+Comparez une valeur avec un opérateur : VALEUR et un seul opérateur au même niveau. SI accepte une seule condition ou un groupe directement sous le verbe.	Put VALUE and one operator at the same level. IF takes one test or a group directly below the verb.
+Compilation.	Compilation.
+Conserver la capture, OUI par défaut.	Keep the capture. Default is OUI.
+Context.	Context.
+Continu.	Continuous mode.
+Convertir l'espace colorimétrique : RGB2GRAY ou GRAY2RGB.	Color conversion using RGB2GRAY or GRAY2RGB.
+Convertir la capture finalisée en SQLite.	Convert the completed capture to SQLite.
+Convertit l'image en niveaux de gris.	Convert to grayscale.
+Corps.	Body.
+Critere.	Criterion.
+Critère de recherche sur le texte de documentation de la définition Python.	Filter Python definitions by their docstrings.
+Critère sur l'annotation de type du paramètre Python recherché.	Match the type annotation of a Python parameter.
+Critère sur un paramètre de la signature Python ; ses sous-attributs précisent ce qui est recherché.	Filter a Python signature by parameter using nested attributes.
+Dans.	Destination.
+Decision maker.	Decision maker.
+Declenchement.	Trigger.
+Defaut.	Default.
+Destination du diagnostic ou fichier de la capture.	Diagnostic destination or capture file.
+Diffuser les résultats de la capture en direct.	Stream capture results live.
+Dossier de travail de la commande.	Command working directory.
+Dossier des fichiers texte.	Folder containing the text files.
+Dossier des fonds.	Backgrounds folder.
+Durée maximale en secondes. Omission : arrêt manuel.	Time limit in seconds. Omit for manual stop.
+Délai maximal en secondes.	Timeout in seconds.
+Détecte les contours de l'image.	Detect image edges.
+Empreinte des signatures exportée par Modux.	Signature fingerprint exported by Modux.
+Encodage du texte à lire.	Text encoding for reading.
+Enregistre le motif pour pouvoir le réutiliser par son nom.	Save the pattern for reuse by name.
+Enregistrer explicitement l'embedding dans un fichier .ref.	Explicitly save the embedding to a .ref file.
+Et non.	And not.
+Et.	And.
+Evaluation.	Evaluation.
+Expression de filtrage de la capture.	Capture filter expression.
+Extension de fichier à retenir	File extension to keep.
+Extension de fichier à retenir.	File extension to keep.
+Extensions des fichiers à lister, séparées par une virgule, par exemple jpg,png.	Comma-separated extensions to list, e.g. jpg,png.
+Extrait la piste audio de la source vidéo.	Extract the audio track from the video.
+FTPS explicite ou FTP sans chiffrement.	Explicit FTPS or unencrypted FTP.
+Fait pivoter l'image.	Rotate the image.
+Faits.	Facts.
+Famille d’adresses IP, AUTO par défaut.	IP address family. Default is AUTO.
+Fichier WAV ou MP3 à analyser.	WAV or MP3 file to analyze.
+Fichier texte ou dossier pour PREPARER.	Text file or folder for PREPARER.
+Filtrer les résultats par état.	Filter results by status.
+Filtrer par voix.	Filter by voice.
+Fin de boucle.	End of loop.
+Flou gaussien.	Gaussian blur.
+Fournisseur.	Provider.
+Identifiant FAUJA de la capture à finaliser.	FAUJA ID of the capture to finalize.
+Identifiant ou résultat d’ouverture de session FTP.	FTP session ID or login result.
+Image de fond.	Background image.
+Inclure les fichiers des sous-dossiers.	Include files in subfolders.
+Inclure les interfaces inactives.	Include inactive interfaces.
+Inclure les sous-dossiers de SOURCE (NON par défaut).	Include subfolders of SOURCE. Default is NON.
+Instant HH:MM:SS dans la vidéo de référence.	Time in the reference video in HH:MM:SS format.
+Interroger Reco.	Query Reco.
+Intervalle entre les sondes en secondes, 1 par défaut pour PING.	Interval between probes in seconds. PING defaults to 1.
+Inverser la condition Nested groups reuse TEST, ALL, ANY and NOT.	Negate the condition. Nested groups reuse TEST, ALL, ANY and NOT.
+Lifetime.	Lifetime.
+Liste de textes transmise par LISTER.	Text list supplied by LISTER.
+Liste explicite de ports TCP, dans l’ordre attendu pour les résultats.	Explicit TCP port list in the desired result order.
+Logiciel cible à lancer.	Application to launch.
+Logiciel ou * pour les actions.	Application or * for actions.
+MODUX, INTEGRALE, TOUTES_LES_VOIX ou une voix.	MODUX, INTEGRALE, TOUTES_LES_VOIX or a voice name.
+MapChecker · a.	MapChecker · to.
+MapChecker · actualiser.	MapChecker · refresh.
+MapChecker · afficher.	MapChecker · show.
+MapChecker · ajouter.	MapChecker · add.
+MapChecker · aller.	MapChecker · go to.
+MapChecker · alternatives.	MapChecker · alternatives.
+MapChecker · altitude.	MapChecker · altitude.
+MapChecker · annee.	MapChecker · year.
+MapChecker · autour.	MapChecker · around.
+MapChecker · avec.	MapChecker · with.
+MapChecker · avions.	MapChecker · aircraft.
+MapChecker · cache.	MapChecker · cache.
+MapChecker · carte.	MapChecker · map.
+MapChecker · champ.	MapChecker · field.
+MapChecker · couche.	MapChecker · layer.
+MapChecker · couches.	MapChecker · layers.
+MapChecker · couleur.	MapChecker · color.
+MapChecker · data.	MapChecker · data.
+MapChecker · de.	MapChecker · from.
+MapChecker · departement.	MapChecker · department.
+MapChecker · duree.	MapChecker · duration.
+MapChecker · eviter.	MapChecker · avoid.
+MapChecker · exact.	MapChecker · exact match.
+MapChecker · fichier.	MapChecker · file.
+MapChecker · format.	MapChecker · format.
+MapChecker · fournisseur.	MapChecker · provider.
+MapChecker · geojson.	MapChecker · GeoJSON.
+MapChecker · hauteur.	MapChecker · height.
+MapChecker · heure.	MapChecker · time.
+MapChecker · isoler.	MapChecker · isolate.
+MapChecker · jeu.	MapChecker · dataset.
+MapChecker · latitude.	MapChecker · latitude.
+MapChecker · licence.	MapChecker · license.
+MapChecker · lieu.	MapChecker · place.
+MapChecker · ligne.	MapChecker · line.
+MapChecker · limite.	MapChecker · limit.
+MapChecker · liste.	MapChecker · list.
+MapChecker · longitude.	MapChecker · longitude.
+MapChecker · masquer.	MapChecker · hide.
+MapChecker · meteo.	MapChecker · weather.
+MapChecker · mode.	MapChecker · mode.
+MapChecker · modele.	MapChecker · model.
+MapChecker · motif.	MapChecker · pattern.
+MapChecker · navires.	MapChecker · vessels.
+MapChecker · nom.	MapChecker · name.
+MapChecker · numero.	MapChecker · number.
+MapChecker · opacite.	MapChecker · opacity.
+MapChecker · optimiser.	MapChecker · optimize.
+MapChecker · option.	MapChecker · option.
+MapChecker · orientation.	MapChecker · orientation.
+MapChecker · page.	MapChecker · page.
+MapChecker · par.	MapChecker · by.
+MapChecker · permanent.	MapChecker · persistent.
+MapChecker · pollution.	MapChecker · pollution.
+MapChecker · precacher.	MapChecker · precache.
+MapChecker · producteur.	MapChecker · producer.
+MapChecker · proximite.	MapChecker · proximity.
+MapChecker · rayon.	MapChecker · radius.
+MapChecker · recherche.	MapChecker · search.
+MapChecker · region.	MapChecker · region.
+MapChecker · retirer.	MapChecker · remove.
+MapChecker · revenir.	MapChecker · return.
+MapChecker · segment.	MapChecker · segment.
+MapChecker · source.	MapChecker · source.
+MapChecker · structure.	MapChecker · structure.
+MapChecker · sujet.	MapChecker · subject.
+MapChecker · survoler.	MapChecker · fly over.
+MapChecker · tag.	MapChecker · tag.
+MapChecker · trafic.	MapChecker · traffic.
+MapChecker · type.	MapChecker · type.
+MapChecker · uic.	MapChecker · UIC.
+MapChecker · via.	MapChecker · via.
+MapChecker · vider.	MapChecker · clear.
+MapChecker · ville.	MapChecker · city.
+MapChecker · vitesse.	MapChecker · speed.
+MapChecker · vue.	MapChecker · view.
+MapChecker · zone.	MapChecker · area.
+Microphone, WAV, texte ou fichier texte à convertir.	Microphone, WAV, text or text file to convert.
+Mode.	Mode.
+Module Python local à importer.	Local Python module to import.
+Moteur.	Engine.
+Mots-clés des actions.	Action keywords.
+Mutualisation.	Sharing.
+Média ou embedding de référence ; contexte indenté.	Reference media or embedding in an indented block.
+Méthode de requête HTTP, HEAD par défaut.	HTTP request method. Default is HEAD.
+Méthodes à rendre disponibles.	Methods to expose.
+Name.	Name.
+Nom DNS ou adresse à résoudre.	DNS name or address to resolve.
+Nom de la propriété à comparer dans la forme courte du test, par exemple FILENAME ou SIZE.	Property in the short test form, e.g. FILENAME or SIZE.
+Nom de la voix à enregistrer.	Name for the saved voice.
+Nom de la voix.	Voice name.
+Nom donné à l'élément courant.	Current item name.
+Nom du fichier	File name.
+Nom du fichier.	File name.
+Nom du serveur à vérifier dans le certificat TLS.	Server name to verify in the TLS certificate.
+Nom d’un motif ou expression régulière	Pattern name or regular expression.
+Nom d’un motif ou expression régulière.	Pattern name or regular expression.
+Nom ou adresse IP de la machine cible.	Target host name or IP address.
+Nom ou identifiant du profil à utiliser.	Profile name or ID.
+Nom ou indice de l’interface réseau.	Network interface name or index.
+Nombre de sondes par saut, 3 par défaut.	Probes per hop. Default is 3.
+Nombre de sondes, 4 par défaut.	Number of probes. Default is 4.
+Nombre maximal de lignes à retourner.	Maximum lines to return.
+Nombre maximal de phrases en mode BANQUE.	Maximum sentences in BANQUE mode.
+Nombre maximal de sauts, 30 par défaut.	Maximum hops. Default is 30.
+Nombre ou liste de nombres en mode AUTO.	Number or list of numbers in AUTO mode.
+Nombre positif d’essais.	Positive number of trials.
+Nouveau WAV ou dossier du lot.	New WAV or batch folder.
+Nouveau WAV.	New WAV file.
+Nouveau nom si un candidat est meilleur.	New name if a candidate performs better.
+Numéro du port TCP.	TCP port number.
+Optimisation.	Optimization.
+Ou.	Or.
+Ouvre le groupe de mesures d'une image : largeur, hauteur ou nombre de pixels.	Image measurements group for width, height or pixel count.
+Owner.	Owner.
+Pendant.	While.
+Performances.	Performance.
+Personne de gauche à droite, à partir de 1.	Person number from left to right, starting at 1.
+Photos avec SFace (OUI) ou les 100 meilleurs fichiers du dossier préparé (INDEX).	Photos with SFace (OUI) or the top 100 files in the prepared folder (INDEX).
+Phrase à lire après le clonage.	Sentence to read after cloning.
+Piste.	Track.
+Port local à rechercher dans les connexions.	Local port to find in the connection list.
+Protocole des connexions à lister.	Connection protocol to list.
+Préparer SFace sans analyser de photo.	Prepare SFace without analyzing a photo.
+Puis.	Then.
+Question.	Question.
+Raccourcis.	Shortcuts.
+Rapport.	Report.
+Redimensionner : largeur,hauteur.	Resize to width,height.
+Remplace la comparaison littérale par un motif.	Use a pattern instead of a literal.
+Remplacer le texte cherché.	Replace matched text.
+Resultat.	Result.
+Retient les valeurs inférieures ou égales au seuil.	Retain values at or below the threshold.
+Retient les valeurs supérieures ou égales au seuil.	Retain values at or above the threshold.
+Retient uniquement les valeurs strictement inférieures au seuil.	Retain values strictly below the threshold.
+Retient uniquement les valeurs strictement supérieures au seuil.	Retain values strictly above the threshold.
+Retourner les captures actives de l’utilisateur.	Return the current user’s active captures.
+Règle conséquence.	Consequence rule.
+Référence MP3 ou WAV si elle n’est pas liée.	Reference MP3 or WAV if no link exists.
+Réservé aux recherches sur un résultat ; dans SI utilisez VALEUR pour la comparaison.	Reserved for filtering results. In IF, compare VALUE.
+Résoudre les noms des routeurs rencontrés.	Resolve router names along the path.
+SFace rapide pour une photo avec une seule personne.	Fast SFace mode for a single person in a photo.
+Session.	Session.
+Si ambiguite.	In case of ambiguity.
+Si.	If.
+Source.	Source.
+Sous-script exécuté quand la condition est vraie. Exemple : SCRIPT.OUI désigne OUI.fja dans le dossier du script principal.	Run a subscript on success. SCRIPT.OUI refers to OUI.fja beside the main script.
+Sous-script facultatif exécuté quand la condition est fausse. Exemple : SCRIPT.NON désigne NON.fja. Les fichiers référencés doivent exister, y compris pour la branche non sélectionnée.	Optional subscript on failure. SCRIPT.NON refers to NON.fja. Both referenced files must exist even when one branch is skipped.
+Suivre les redirections HTTP, OUI par défaut.	Follow HTTP redirects. Default is OUI.
+Surface de présentation du résultat réseau.	Where to show network results.
+Taille maximale du fichier en mébioctets.	Maximum file size in MiB.
+Temps.	Time.
+Toutes les conditions doivent être vraies Nested groups reuse TEST, ALL, ANY and NOT.	All conditions must hold. Nested groups reuse TEST, ALL, ANY and NOT.
+Toutes, titre, phrase exacte ou motif avec astérisque.	All, title, exact phrase or wildcard pattern using an asterisk.
+Traitement.	Processing.
+Transmettre.	Forward.
+Type de résultat attendu pour l’analyse de capture.	Expected capture analysis result type.
+Type d’enregistrement DNS recherché.	DNS record type.
+Type facultatif de source.	Optional source type.
+Type.	Type.
+URL de la vidéo.	Video URL.
+Version rule.	Rule version.
+Version software.	Software version.
+Visage de référence à sélectionner, à partir de 1.	Reference face index starting at 1.
+Voix de départ.	Original voice.
+Voix locale à créer ou remplacer.	Local voice to create or replace.
+Voix séparées par des virgules ou TOUTES_LES_VOIX.	Comma-separated voices or TOUTES_LES_VOIX.
+Voix à compléter.	Voice to extend.
+Voix à exporter.	Voice to export.
+Vérifie la fin du texte.	Check the end of the text.
+Vérifie le début du texte.	Check the start of the text.
+Vérifie que le texte contient la valeur indiquée.	Check whether the text contains the given value.
+WAV de référence.	Reference WAV.
+État technique des phrases.	Technical status of sentences.

@@ -1,0 +1,55 @@
+Modux 3D · NudeNet · FR / EN
+
+Ces vidéos montrent la galerie de l’application de bureau. Les trois images sont
+fournies dans Photos. L’interface de galerie 3D est distribuée séparément. Les commandes
+et légendes ainsi que les classes détectées sont dans la langue indiquée.
+Les menus et les libellés « Fichier » et « Modifié » restent en français.
+La vidéo française omet sept secondes d’attente au lancement de l’analyse.
+
+Les trois images du dossier de démonstration sont analysées localement.
+Le filtre VISAGE_FEMININ conserve le portrait. OU accepte une des deux
+détections, ET exige les deux sur la même image. Ici, ET ne retient donc
+aucun fichier. SANS VISAGE_FEMININ laisse les deux paysages.
+Les détections peuvent être erronées. Les fichiers restent intacts.
+
+The three sample images are in Photos. The 3D gallery shown in these
+recordings is distributed separately. Commands, captions and class names use the indicated language.
+Menus and the file details headings “Fichier” and “Modifié” remain in French.
+The French recording omits seven seconds of waiting as the scan starts.
+Three images are scanned locally. FACE_FEMALE keeps the
+portrait. OR accepts either detection. AND requires both in one image and
+returns no matches here. WITHOUT FACE_FEMALE leaves the two landscapes.
+Model detections may be incorrect. Filtering preserves the original files.
+
+Images
+
+• Hopper.jpg — Grace Hopper, James S. Davis, U.S. Navy, 1984.
+  Portrait distribué avec Matplotlib sous le nom grace_hopper.jpg.
+  Public domain in the United States. Official portrait DN-SC-84-05971.
+  Ce portrait illustre un exercice. Ni l’U.S. Navy ni le ministère américain
+  de la Défense ne parrainent FAUJA ou Modux.
+  Use of released U.S. Navy imagery does not constitute product or organizational endorsement of any kind by the U.S. Navy or the Department of Defense.
+  https://www.history.navy.mil/content/history/nhhc/about-us/services-and-policies/photo-archives-services-and-policies.html
+  https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg
+  https://matplotlib.org/stable/gallery/user_interfaces/mplcvd.html
+• Alpes.png, Canyon.png — Décors vectoriels originaux du guide FAUJA.
+  Original vector landscapes from the FAUJA guide, welcome.tex.
+
+Relecture / Replay
+
+Dans Modux 3D, lancer la première ligne avec Ctrl+Entrée, puis modifier
+la commande dans la galerie et valider chaque nouvelle ligne avec Entrée.
+In Modux 3D, submit the first line with Ctrl+Enter. Edit the command
+inside the gallery and press Enter to apply each subsequent line.
+
+CHERCHER DESTINATION="Photos" NUDENET CLASSE=SANS VISAGE_MASCULIN
+CHERCHER DESTINATION="Photos" NUDENET CLASSE=VISAGE_FEMININ
+CHERCHER DESTINATION="Photos" NUDENET CLASSE=VISAGE_FEMININ OU VISAGE_MASCULIN
+CHERCHER DESTINATION="Photos" NUDENET CLASSE=VISAGE_FEMININ ET VISAGE_MASCULIN
+CHERCHER DESTINATION="Photos" NUDENET CLASSE=SANS VISAGE_FEMININ
+
+SEARCH DESTINATION="Photos" NUDENET CLASS=WITHOUT FACE_MALE
+SEARCH DESTINATION="Photos" NUDENET CLASS=FACE_FEMALE
+SEARCH DESTINATION="Photos" NUDENET CLASS=FACE_FEMALE OR FACE_MALE
+SEARCH DESTINATION="Photos" NUDENET CLASS=FACE_FEMALE AND FACE_MALE
+SEARCH DESTINATION="Photos" NUDENET CLASS=WITHOUT FACE_FEMALE

@@ -1,0 +1,341 @@
+\chapitre{Premier résultat}
+\introChapitre{Pour détourer une personne dans l’éditeur, ouvrez le guide illustré \texttt{Demarrer-FR.pdf}. Cette annexe présente les outils en ligne de commande et le catalogue complet du langage. Les premiers ateliers utilisent les sources du projet.}
+
+\section{Choisir son parcours}
+\textbf{Je découvre FAUJA.} Faites tourner le premier exemple, puis remplacez son message. Passez ensuite aux ateliers sur le langage et les fichiers.
+
+\textbf{Je connais déjà les scripts.} Allez au chapitre~\ref{desktop} pour les variables et les branches, ou au chapitre~\ref{modux} pour la saisie interactive. Ces parcours supposent une installation PC complète.
+
+\textbf{Je cherche un mot précis.} Le chapitre~\ref{catalog} regroupe les fiches par ordre alphabétique. Utilisez les signets du PDF ou recherchez une graphie comme \code{MAJUSCULE}. Le lien FAUJA en tête de page ramène au sommaire.
+
+\section{Construire le prototype local}
+Ouvrez un terminal à la racine des sources. Les dossiers \code{tools}, \code{examples} et \code{src} doivent y être visibles. Utilisez Python 3.12 ou plus récent. Si votre commande est \code{python3}, gardez ce nom dans chaque exemple.
+\begin{extraitcode}{Fauja}
+python --version
+python tools/build_community.py
+python dist/FAUJA-Community.pyz --language-help
+\end{extraitcode}
+Le fichier \code{.pyz} regroupe les outils du langage. Gardez Python installé. L’archive se reconstruit après une évolution du code. Ce parcours ne demande ni SDK local ni fenêtre graphique.
+
+\SmallTitle{Lancer un premier exemple}
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
+\end{extraitcode}
+La réponse est un objet JSON. Repérez la liste \code{results}. Elle contient \texttt{BONJOUR, FAUJA !}. La clé \code{instruction_count} indique une instruction. Les autres clés fournissent du contexte sur les résultats.
+
+Une commande de terminal longue peut occuper plusieurs lignes dans ce livre. Saisissez-la sur une seule ligne. Dans un fichier \code{.fja}, conservez au contraire les sauts de ligne et les retraits indiqués.
+
+\begin{note}
+Les fiches de ce livre décrivent tout le catalogue PC. L’archive de ligne de commande offre ici l’aide, la traduction, la simulation, la référence et l’exécution restreinte. Les commandes Modux de l’archive couvrent l’aide, la traduction, la simulation et la référence. L’IDE, le terminal complet, les flux et les intégrations relèvent du poste équipé.
+\end{note}
+
+\chapitre{Écrire et traduire}
+\introChapitre{Créez un fichier texte UTF-8 nommé \texttt{essai.fja} à la racine. Vérifiez son extension réelle, en particulier si votre éditeur ajoute automatiquement \texttt{.txt}.}
+\section{Lire une instruction}
+\begin{extraitcode}{Fauja}
+# Une note pour la prochaine lecture
+MAJUSCULE:
+    .TEXTE: "Bonjour Ada"
+NOMBRE_MOTS:
+    .TEXTE: "Bonjour Ada"
+SOMME:
+    .LISTE: [3, 5, 8]
+\end{extraitcode}
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz --safe-run essai.fja
+\end{extraitcode}
+Vérifiez les trois résultats dans l’ordre. Vous devez lire \texttt{BONJOUR ADA}, puis 2 et 16. Remplacez 8 par 10. Seul le dernier résultat devient 18.
+
+Un verbe commence en colonne 1 et se termine par deux-points. L’attribut commence par un point. Décalez-le de quatre espaces ou d’une tabulation. Choisissez une convention pour tout le fichier. Un attribut vide peut recevoir des enfants, décalés d’un niveau supplémentaire. Un retour à la colonne 1 ouvre l’instruction suivante.
+
+\section{Choisir une valeur}
+\textbf{Texte et chemins.} Utilisez des guillemets droits pour conserver les espaces. Dans une commande, citez aussi les chemins. Un nombre cité peut devenir du texte.
+
+\textbf{Liste et nombre.} Entourez la liste de crochets et séparez ses éléments par des virgules. Écrivez un nombre décimal avec un point. Utilisez \code{VRAI} ou \code{FAUX} dans les champs booléens. Une liste de nombres alimente les calculs, une liste de textes peut alimenter une concaténation.
+
+\textbf{Commentaire et variable.} Le caractère \texttt{\#} introduit un commentaire hors des chaînes. Dans un script local complet, \texttt{\%NOM} relit une valeur. Entre guillemets, le même texte désigne les quatre caractères eux-mêmes.
+
+\SmallTitle{Limites du mode restreint}
+Utilisez les conversions de casse, le comptage de mots, l’affichage de texte, la somme, la moyenne, les extrêmes, la longueur ou la concaténation simple. L’entrée est limitée à 256\,000 caractères. Les imports, variables, retours stockés, blocs imbriqués et accès du script aux fichiers sont exclus. Un séparateur de concaténation est limité à 64 caractères. Face à un refus, identifiez l’instruction concernée avant d’envisager un mode doté de plus de droits.
+
+\section{Changer la langue du script}
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz --translate EN essai.fja
+\end{extraitcode}
+Repérez \code{UPPER}, \code{TEXT}, \code{WORDCOUNT} et \code{SUM}. Le texte entre guillemets reste en français. Le traducteur multilingue réécrit les mots connus et contrôle la résolution. Un nom inconnu ou devenu ambigu peut interrompre l’opération. Copiez le résultat dans un autre fichier UTF-8, puis comparez les sorties du mode restreint.
+
+Après \code{--translate}, choisissez une langue de script. Utilisez \code{FR} pour le français, \code{EN} pour l’anglais, \code{JA} pour le japonais, \code{ES} pour l’espagnol, \code{NL} pour le néerlandais ou \code{SV} pour le suédois. Par exemple, \code{MAJUSCULE} devient \code{HOOFDLETTERS} en néerlandais et \code{VERSALER} en suédois. Dans le champ des classes NudeNet, les noms et les opérateurs suivent la langue choisie.
+
+\begin{avertissement}
+Une redirection vers le fichier d’origine peut le vider avant lecture. Gardez des noms distincts, même pour transformer un seul mot.
+\end{avertissement}
+Pour afficher le catalogue en Markdown ou découvrir les options de commande courte, utilisez les commandes suivantes séparément.
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz --reference FR
+python dist/FAUJA-Community.pyz modux --language-help
+\end{extraitcode}
+
+\chapitre{Prévoir les effets}
+\introChapitre{Vous préparez un rapport qui doit changer de nom. Faites d’abord l’essai sur des fichiers fictifs. L’objectif est de repérer une collision avant toute écriture.}
+\section{Simuler une suite}
+Créez un dossier vide \code{atelier} à la racine. Dans ce dossier, enregistrez \code{plan.fja} avec le contenu suivant.
+\begin{extraitcode}{Fauja}
+ECRIRE:
+    .CHEMIN_FICHIER: "brouillon.txt"
+    .TEXTE: "Version de travail"
+DEPLACER:
+    .SOURCE: "brouillon.txt"
+    .DESTINATION: "rapport.txt"
+\end{extraitcode}
+Depuis la racine, lancez la simulation.
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz --simulate atelier/plan.fja
+\end{extraitcode}
+Suivez \code{steps} de haut en bas. Les deux étapes doivent porter \code{would_change}. Le déplacement tient compte du brouillon virtuel. Dans le dossier, seul le script doit être visible.
+
+\section{Provoquer une collision}
+Créez vous-même \code{atelier/rapport.txt} avec le mot \texttt{original}. Relancez la même commande. L’écriture reste prévue, le déplacement passe à \code{blocked}. Lisez \code{reason} puis contrôlez le fichier dans l’éditeur. Il contient toujours \texttt{original}. Choisissez une destination encore libre dans le script pour résoudre le conflit.
+
+\textbf{Lire les autres états.} \code{skipped} désigne une étape après un blocage. \code{unknown} laisse un effet indéterminé, par exemple pour une branche ou un chemin dynamique. Si une extraction précède une étape, le contenu de l’archive peut rendre la suite incertaine.
+
+\textbf{Interpréter le code de sortie.} Une simulation sans blocage prévu renvoie 0, un blocage prévu 1 et une erreur de saisie 2. Dans PowerShell, consultez \texttt{\$LASTEXITCODE} juste après la commande. Vérifiez aussi chaque état, même avec 0.
+
+\begin{importantEncart}
+La simulation lit les métadonnées et les dépendances. Elle raisonne sur l’existence de chemins locaux explicites. Elle ne prouve ni les permissions, ni l’intégrité du contenu, ni la réussite de l’action. Aucun verrou ne protège la cible entre deux commandes.
+\end{importantEncart}
+La couverture concerne l’écriture, la création, le déplacement, la suppression, la modification, les archives ZIP, la compression, la décompression et la concaténation WAV. Pour un choix incertain, travaillez sur des copies et conservez les originaux.
+
+\chapitre{Construire un script PC}\label{desktop}
+\introChapitre{Ce chapitre utilise le moteur local complet, l’éditeur et des fichiers de confiance. Vous allez transmettre un résultat à l’instruction suivante, rechercher des fichiers puis choisir une branche.}
+
+\section{Préparer le poste}
+Le dépôt contient les sources de l’éditeur. Pour ouvrir l’IDE d’origine sous Windows x64, utilisez le moteur compilé fourni séparément et un environnement Python 3.14 dédié. Les SDK de développement FHUD et SoftHUB restent privés. Suivez la rubrique Windows de \code{community/README.md} pour installer le moteur, puis lancez depuis la racine du projet les commandes suivantes dans cet environnement.
+\begin{extraitcode}{Fauja}
+cd src
+python -m fauja.community_ide
+\end{extraitcode}
+Si vous ne disposez pas encore du moteur, les premiers chapitres vous permettent de tester le langage avec Python seul. Certaines commandes avancées nécessitent des extensions ou des services distincts.
+
+\section{Réutiliser une valeur}
+\begin{extraitcode}{Fauja}
+MAJUSCULE:
+    .TEXTE: "Ada"
+    .RETOUR:
+        .MODE: RETOURNER_ET_STOCKER
+        .DANS: TITRE
+AFFICHER:
+    .TEXTE: %TITRE
+\end{extraitcode}
+Vous obtenez \texttt{ADA} deux fois. Dans \code{DANS}, donnez le nom seul. À la lecture, préfixez-le par \texttt{\%}. Le mode \code{NORMAL} renvoie la valeur, \code{STOCKER} conserve la valeur et rend \code{None}, le troisième fait les deux. Chaque instruction garde sa position dans la liste des résultats.
+
+Vous pouvez relire le dernier résultat d’un verbe avec \texttt{\%UPPER}. Une variable du même nom est prioritaire. Ces références appartiennent à l’exécution courante.
+
+\section{Filtrer un dossier}
+Créez deux fichiers dans un dossier de test. L’un s’appelle \code{large.txt} et contient dix caractères ASCII, l’autre \code{mini.txt} en contient deux. Enregistrez le script à côté.
+\begin{extraitcode}{Fauja}
+CHERCHER:
+    .DESTINATION: "."
+    .CRITERES:
+        .TOUTES:
+            .CONDITION:
+                .CHAMPS:
+                    .TAILLE:
+                        .SUPERIEUR_A: 3
+            .CONDITION:
+                .CHAMPS:
+                    .NOM_FICHIER:
+                        .CONTIENT: "large"
+\end{extraitcode}
+Attendez-vous à trouver \code{large.txt}. Le critère de taille compte les octets. Le second examine le nom sans extension. Avec \code{TOUTES}, tous les tests doivent réussir. \code{AU_MOINS_UNE} en demande un, \code{NON} inverse un seul test ou groupe. Utilisez \code{SELECT} pour filtrer ensuite une liste de chemins déjà obtenue.
+
+En forme compacte, le filtre peut contenir \texttt{ET}, \texttt{OU}, \texttt{XOR} et \texttt{SANS}. Avec \texttt{XOR}, une seule condition doit réussir. Regroupez les alternatives entre parenthèses. Les paramètres d’action restent littéraux.
+
+\section{Choisir une branche}
+Créez trois fichiers voisins. Dans \code{OUI.fja}, placez une conversion en majuscules de \texttt{oui}. Faites de même pour \code{NON.fja} avec \texttt{non}. Enregistrez le bloc suivant dans \code{choix.fja}.
+\begin{extraitcode}{Fauja}
+SI:
+    .CONDITION:
+        .VALEUR: 3
+        .SUPERIEUR_A: 2
+    .ALORS: SCRIPT.OUI
+    .SINON: SCRIPT.NON
+\end{extraitcode}
+Exécutez le fichier principal dans l’IDE. Remplacez 3 par 0 pour changer de branche. Une seule comparaison accompagne la valeur. Les deux fichiers cités doivent exister, même si une branche reste inactive. Pour viser un sous-dossier, \code{SCRIPT.MES_UTILS.OUI} désigne \code{MES_UTILS/OUI.fja}.
+
+\section{Déclarer une fonction}
+\begin{extraitcode}{Fauja}
+SET:
+    .TYPE: FONCTION
+    .NOM: CRIER
+    .TYPE_RETOUR: STRING
+    .PARAMETRES:
+        .MESSAGE:
+            .TYPE: TEXTE
+    .CORPS:
+        MAJUSCULE:
+            .TEXTE: %MESSAGE
+CRIER:
+    .MESSAGE: "Bravo"
+\end{extraitcode}
+Le corps produit \texttt{BRAVO}. Le type vérifie la dernière valeur à la sortie. Une erreur de type ne défait pas les effets précédents. Choisissez \code{ANY} pour une valeur libre, ou \code{STRING}, \code{INTEGER}, \code{NUMBER}, \code{BOOLEAN}, \code{ARRAY} ou \code{OBJECT} pour un contrat précis. Pour renommer simplement une action existante, consultez la variante \code{ALIAS} de \code{SET}.
+
+\chapitre{L’éditeur et le partage}
+\introChapitre{L’éditeur associe à chaque onglet son texte, ses modifications et son dernier résultat. Utilisez le créateur visuel pour découvrir les paramètres puis observez le code qu’il écrit.}
+\section{Du brouillon au résultat}
+\begin{listeNumerotee}
+\element{Créez un onglet avec Ctrl+N, ouvrez avec Ctrl+O et enregistrez avec Ctrl+S. Enregistrez avant d’utiliser un chemin relatif.}
+\element{Tapez le début du verbe, puis Ctrl+Espace. Utilisez les flèches et Tab ou Entrée pour insérer une suggestion. Échap ferme la liste. Dans un chemin, Tab peut insérer le sous-dossier proposé.}
+\element{Vérifiez le mot dans \textbf{Propriétés}. \textbf{Recherche} filtre le catalogue. Choisissez la langue dans \textbf{Configuration}, puis \textbf{Langues…}. Ctrl et la molette ajustent la taille du texte.}
+\element{Cliquez sur \textbf{Analyser}. Corrigez la première erreur puis recommencez. Avec un script de confiance, Ctrl+Entrée exécute. Le résultat reste lié à l’onglet initial.}
+\end{listeNumerotee}
+Une liste de fichiers ouvre une mosaïque. Un média seul peut ouvrir un aperçu selon les codecs. \textbf{Détacher l’aperçu} crée une fenêtre pour l’onglet courant. Fermez-la pour rattacher le résultat. Après une erreur, vérifiez si vous consultez encore le résultat précédent.
+
+\textbf{Arrêter} demande une annulation. Une action engagée peut se terminer. Une seule exécution est active à la fois. À la fermeture, l’IDE attend jusqu’à dix secondes avant de se réactiver si le travail continue.
+
+\section{Choisir une langue ou améliorer une traduction}
+Dans \textbf{Configuration}, ouvrez \textbf{Langues…}. Sélectionnez le français, l’anglais, l’espagnol, le japonais, le néerlandais ou le suédois puis cliquez sur \textbf{Appliquer}. Les menus, les commandes, les suggestions, l’aide et les exemples suivent ce choix. Le contenu d’un script déjà modifié reste intact. Pour traduire un script existant, utilisez la commande présentée plus haut en conservant l’original.
+
+La traduction japonaise est partielle. Pour proposer une correction, indiquez le nom de l’écran, la phrase affichée et votre suggestion.
+
+Pour corriger un libellé, cliquez sur \textbf{Dossier des traductions}. Ouvrez \code{ide/fr.json} dans un éditeur de texte. Dans \code{"Exécuter": "Exécuter"}, modifiez la partie droite, conservez les variables éventuelles et enregistrez en UTF-8. Cliquez sur \textbf{Recharger} puis \textbf{Appliquer}. Un texte manquant conserve sa traduction d’origine. L’éditeur signale les entrées à vérifier.
+
+Le dossier \code{help} contient les textes pédagogiques. Le dossier \code{setup} regroupe les libellés de l’installation et des modules. Pour essayer une autre langue de menus, copiez un fichier de \code{ide} sous un nouveau code de langue, par exemple \code{fi.json}. Indiquez son nom local dans \code{name}. Rechargez pour essayer cette traduction. Choisir à nouveau une langue de FAUJA rétablit les menus correspondants.
+
+\section{Créer visuellement}
+Dans \textbf{Créer visuellement}, survolez une action, lisez sa description puis choisissez un scénario. Les fichiers liés figurent sous son titre. Renseignez les champs obligatoires, ajoutez des attributs ou sous-attributs et contrôlez le panneau de droite. Pour passer une référence comme \texttt{\%TITRE}, activez \textbf{Sans guillemets}. Pour un texte, laissez cette option désactivée.
+
+Choisissez \textbf{Appliquer à l’éditeur} puis analysez le texte. Rouvrez le formulaire pour ajuster un champ. Les verbes sans interpréteur et \code{LOOP} restent hors de la liste d’actions.
+
+\section{Préparer un dossier transportable}
+Dans le script source, sélectionnez un champ, puis \textbf{Exposer le champ}. Le marqueur \texttt{\# @EXPOSE} précède sa ligne. Exposer un groupe rend aussi ses enfants modifiables. Enregistrez, puis choisissez \textbf{Importer un script} dans le parent. Le menu contextuel permet d’actualiser le bloc ou de retirer l’import.
+
+Avec \textbf{Préparer le partage}, sélectionnez un dossier vide. FAUJA copie le fichier principal, les imports et les branches. Contrôlez les dépendances externes regroupées dans \code{_imports/}. Testez une copie du dossier complet depuis un autre emplacement. Retirez les informations privées et signalez les outils que le destinataire devra fournir.
+
+\chapitre{Travailler avec Modux}\label{modux}
+\introChapitre{Dans Modux, une commande tient sur une ligne. Une barre verticale transmet le résultat à une étape compatible. Commencez par une transformation de texte.}
+\section{Préparer et soumettre}
+Sur le poste complet, lancez \code{modux} ou utilisez F4 dans la console FAUJA. Dans la saisie Modux, tapez la première ligne et appuyez sur Entrée pour préparer. Vérifiez le texte, puis Ctrl+Entrée pour soumettre. Recommencez séparément avec les lignes suivantes.
+\begin{extraitcode}{Fauja}
+majuscule texte="Ada"
+upper text="Ada" | lower
+sum list=[1, 2, 3] | display
+\end{extraitcode}
+Vous devez obtenir successivement \texttt{ADA}, \texttt{ada} et 6. Tab complète les mots et les actions compatibles après la barre. Dans la palette, préfixez une commande courte par \code{fauja}. Le bloc de retour des scripts reste propre au fichier.
+
+Pour une mutation couverte ou du Python personnel, examinez les effets et la cible. Si la demande vous convient, saisissez \code{CONFIRMER} puis Ctrl+Entrée. Une autre commande remplace la demande. Si le fichier a changé, préparez à nouveau.
+
+\SmallTitle{Dans l’archive Community}
+La simulation Modux traite une commande locale simple à la fois, depuis le dossier courant. Pour simuler une suite, créez un script et utilisez l’atelier du chapitre 3. La ligne suivante illustre la traduction dans PowerShell récent avec Python.
+\begin{extraitcode}{Fauja}
+python dist/FAUJA-Community.pyz modux --translate FR 'upper text="Ada"'
+\end{extraitcode}
+
+\section{Reprendre une commande}
+F6 parcourt les onglets, dont l’historique et l’aide. Alt+S ouvre la bibliothèque. Dans le sélecteur, utilisez \code{:exemples}, filtrez avec \code{/texte}, puis choisissez un numéro. Avec \code{:scenarios}, ouvrez un scénario et ses annexes dans le brouillon. Relisez avant F5 dans le brouillon FAUJA. Ctrl+S enregistre une copie avec les annexes. Revenez avec \code{:scripts}.
+
+Dans la saisie Modux, Ctrl+S prépare un extrait. Répétez pour changer la portée entre sélection, étape et commande entière. Tab choisit la durée de conservation. Nommez puis validez. Alt+N ouvre les extraits. Dans le volet des modèles, F2 puis les flèches et Entrée insèrent une variante. Tab et Maj+Tab parcourent ses champs.
+
+\section{Parcourir des fichiers}
+\begin{extraitcode}{Fauja}
+chercher fichier extension="txt" destination="."
+read filepath="note.txt" | wordcount
+\end{extraitcode}
+Exécutez la première commande dans votre dossier d’essai, puis remplacez \code{note.txt} par un résultat réel avant la seconde. La recherche d’un nom sans extension diffère de celle d’un chemin entier. Les tailles nues sont en octets. Pour une date, \code{APRES} exclut toute la journée indiquée. Utilisez le format AAAA-MM-JJ ou JJ/MM/AAAA.
+
+Avec l’outil PC \code{--stream}, une recherche compatible produit un lot JSON par ligne, sans tri final. Le lecteur doit traiter chaque lot dès réception. Le mode historique conserve son tri.
+
+\chapitre{Options du poste complet}
+\introChapitre{Vérifiez la présence du service, du matériel, des modèles et des autorisations nécessaires. Le catalogue peut décrire une intégration absente de votre poste.}
+\section{Médias, voix et carte}
+Sous Windows, F3 ouvre les lecteurs et sources. Filtrez, sélectionnez avec les flèches puis validez l’aperçu. F2 prépare la commande. Ctrl+E revient au texte et F7 agrandit la vue. Pour un onglet, confirmez explicitement le partage audio dans le navigateur. F9 puis Entrée termine la capture choisie. Vérifiez le fichier produit avant de fermer.
+
+Dans Modux 3D, une suite ajoutée au dernier résultat peut le réutiliser avec Entrée. Ctrl+Entrée relance l’ensemble, y compris une prise micro. Sélectionnez une image de la galerie avant de poursuivre. \code{AIDE RECO} vérifie les accès. Pour une référence, imbriquez \code{FICHIER} dans \code{REFERENCE}. Une image source seule ne définit pas la référence.
+
+Utilisez uniquement des enregistrements et portraits autorisés. Le clonage conserve la voix dans le profil et peut remplacer une version du même nom. Pour une image, le filtre par classe combine des détections sur cette même image. Une absence de détection laisse une incertitude sur le contenu.
+
+Si MapChecker est disponible, comparez le trajet et les bornes proches avec cette saisie Modux. La résolution des lieux et les couches dépendent des données du fournisseur.
+\begin{extraitcode}{Fauja}
+ITINERAIRE[DE="Marseille" A="Lyon" PROXIMITE[TYPE="bornes électriques" RAYON=3km] CARTE=3D]
+\end{extraitcode}
+
+\section{Règles et Android}
+Une règle nommée combine des faits. Dans l’exemple, la portée est celle du script. Essayez ensuite une valeur différente, puis omettez le fait pour observer une conclusion indéterminée.
+\begin{extraitcode}{Fauja}
+REGLE: PRET
+    .LIFETIME: SCRIPT
+    .SI:
+        .OK: VRAI
+DEDUIRE: PRET
+    .OK: VRAI
+\end{extraitcode}
+Sur Android, importez le document via le sélecteur et gardez une copie exportée. La version mobile gère les conversions de texte, le comptage des mots, l’affichage textuel et les règles en mémoire. Les définitions expirent avec le script. Les rapports disque, les fonctions personnelles, Reco et la simulation PC restent hors du profil local. L’APK et le poste sont distincts et ne synchronisent pas automatiquement leurs scripts.
+
+\section{Applications et services}
+\code{SOFTHUB.LISTER} avec \code{.OBJET} accepte notamment \code{LOGICIELS}, \code{ACTIONS}, \code{WIDGETS}, \code{ZONES}, \code{COMMANDES} et \code{LOGS}. Une déclaration de widget peut exister quand l’application est fermée. Les zones exigent une fenêtre qui les publie. Après une coupure, utilisez sur PC \code{modux --receipt IDENTIFIANT} avec la même identité avant de soumettre une nouvelle demande.
+
+Pour une session de fichiers autorisée, ouvrez \code{@FTP}, choisissez le profil puis contrôlez \code{FTP.ETAT}. Listez avec \code{FTP.LISTER} avant de choisir un chemin. Privilégiez FTPS explicite avec un serveur compatible. Fermez par \code{FTP.DECONNECTER}. Dans un script, transmettez le résultat de connexion au champ \code{SESSION}.
+
+Pour \code{CHATGPT}, vérifiez la clé d’environnement \code{OPENAI_API_KEY} et le contenu avant envoi. Le mode \code{SUIVI} transmet aussi les échanges récents. Gardez les secrets et données privées hors des commandes et des captures.
+
+\section{Python et extensions}
+Dans Configuration puis Environnement, réglez les dossiers des environnements, imports, exemples, scripts, extraits et identifiants. Associez chaque module à son environnement. Une configuration explicite contradictoire provoque un diagnostic. Sur PC, les valeurs protégées du profil Windows ne sont pas injectées automatiquement dans les scripts.
+
+Du Python personnel s’exécute avec vos droits. Un processus séparé possède une limite de 300 secondes et 16 Mio par flux. Ces limites ne plafonnent pas sa mémoire interne. Vérifiez le code, y compris les modules importés.
+
+Voici un contrôle depuis l’environnement complet. La validation retourne une liste de diagnostics. L’exécution restreinte ne se déclenche ici que si la liste est vide.
+\begin{extraitcode}{Python}
+from FaujaLang import validate, execute_restricted
+source = 'UPPER:\n    .TEXT: "Ada"'
+errors = validate(source)
+print(errors or execute_restricted(source)["results"])
+\end{extraitcode}
+
+\chapitre{Votre premier module}
+\introChapitre{Essayez un petit module qui place un prénom entre crochets. L’éditeur de traductions et cet exemple sont fournis avec l’IDE. Vous pouvez explorer l’exemple sans lancer son code.}
+
+\section{Essayer le modèle}
+Dans \textbf{Scripts}, ouvrez \textbf{Extensions…}, puis \textbf{Créer un module…} et \textbf{Partir de l’exemple}. Si le module \code{FRAMES} existe déjà, sélectionnez-le dans la liste et ouvrez \textbf{Traductions…}.
+
+Choisissez \textbf{Français}. Parcourez le nom du module, la commande \code{FRAME} et son paramètre \code{TEXT}. Leurs identifiants restent fixes. Les mots que vous écrivez dans un script sont \code{ENCADRER} et \code{TEXTE}. Passez à une autre langue pour comparer les textes.
+
+Cliquez sur \textbf{Enregistrer}, puis sur \textbf{Ouvrir le dossier}. Lisez \code{main.py}. Ce fichier contient la fonction qui entoure le texte de crochets. Le fichier \code{module.toml} décrit les commandes et rassemble les traductions.
+
+\begin{avertissement}
+Un module Python peut agir avec vos droits. N’activez que du code que vous avez vérifié. Toute modification du manifeste ou du programme demande une nouvelle approbation.
+\end{avertissement}
+
+Cliquez sur \textbf{Activer} et vérifiez la version indiquée. Fermez la fenêtre des extensions. Ouvrez un nouveau script, saisissez ces deux lignes puis appuyez sur \textbf{F5}.
+\begin{extraitcode}{Fauja}
+ENCADRER:
+    .TEXTE: "Ada"
+\end{extraitcode}
+Vous obtenez \code{[Ada]}. Supprimez la deuxième ligne et relancez. Les crochets restent vides, \code{[]}. Remplacez le prénom par le vôtre.
+
+\section{Écrire vos propres textes}
+Choisissez \textbf{Créer un module…}. Saisissez des identifiants stables pour le module et la commande. Ajoutez vos paramètres séparés par des virgules. Laissez la variante de recherche vide si votre module ne propose pas de nouveau type de recherche.
+
+Pour chaque rubrique, indiquez un nom ou un mot-clé, puis une description courte, une aide et un didacticiel. Une étoile signale chaque texte manquant. \textbf{Champ manquant suivant} vous y amène. \textbf{Garder le brouillon} conserve les champs vides. Vous pouvez terminer le français et l’anglais avant d’ajouter les autres langues.
+
+Le modèle de départ d’un module vierge renvoie les données reçues. Écrivez son comportement dans \code{main.py}. Une traduction modifie les mots visibles. Votre fonction reçoit toujours les mêmes identifiants, quelle que soit la langue du script.
+
+\chapitre{Résoudre un problème}
+\SmallTitle{Le terminal ne trouve pas le fichier}
+Vérifiez le dossier courant, l’extension réelle et les guillemets. Contrôlez \code{python --version}, puis lancez \code{python dist/FAUJA-Community.pyz --version}. Reconstruisez après une mise à jour.
+
+\SmallTitle{Le diagnostic vise un attribut}
+Remontez jusqu’au parent et vérifiez le point, le retrait et le type. Essayez un verbe seul avec sa donnée obligatoire. Ajoutez un champ à la fois. Si une valeur apparaît telle quelle, cherchez les guillemets autour de la référence.
+
+\SmallTitle{Une action existe dans l’aide mais échoue}
+Identifiez d’abord l’édition et le mode. Vérifiez ensuite les fichiers des deux branches, les services, le profil et les permissions. Pour une erreur sur une opération d’écriture, recommencez la simulation depuis un dossier jetable.
+
+\SmallTitle{Je veux signaler un défaut}
+Conservez la version, le système, le mode utilisé, le plus petit exemple reproductible, le résultat attendu et le diagnostic exact. Remplacez les chemins personnels, identifiants, voix et documents par des données fictives. Pour un problème sensible, choisissez un canal privé.
+
+\chapitre{Catalogue des verbes}\label{catalog}
+\introChapitre{Les \VerbCount{} fiches suivantes couvrent \PathCount{} chemins d’attributs. Le sommaire ouvre chaque fiche. Les graphies permettent de passer d’une langue à l’autre sans traduire les noms personnels.}
+
+\textbf{Domaine.} Chaque fiche annonce son état, les modes déclarés et le type de sortie. Une entrée de catalogue peut participer à l’analyse sans être exécutable. Les intégrations dépendent du poste. Les effets et permissions déclarés peuvent être partiels.
+
+\textbf{Chemins.} Dans une fiche, \code{.RETOUR.MODE} représente un bloc puis un enfant. Écrivez un niveau par ligne comme dans le chapitre~\ref{desktop}. Les points d’un nom de verbe qualifié restent sur la même ligne.
+
+\textbf{Symboles.} L’astérisque indique un champ obligatoire du catalogue. \texttt{[]} marque un champ répétable et les points de suspension un groupe récursif. Les alternatives peuvent s’exclure. Un champ marqué en rouge est refusé dans le contexte affiché. Quand le type dépend du contexte, confirmez la valeur dans l’éditeur. Les exemples sont indépendants. Pour les fichiers, préparez les sources dans un dossier de test vide et gardez les destinations libres.

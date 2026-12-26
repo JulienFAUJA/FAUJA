@@ -1,0 +1,108 @@
+% FAUJA's illustrated start guide. BookForge supplies the page, type and callouts.
+\input{layout.tex}
+\definecolor{ink}{HTML}{102D46}
+\definecolor{sea}{HTML}{066A63}
+\definecolor{frost}{HTML}{ECF7F5}
+\definecolor{coral}{HTML}{ED7050}
+\definecolor{cream}{HTML}{FFE1A8}
+\definecolor{rock}{HTML}{185A67}
+\definecolor{sky}{HTML}{9DE1DA}
+\definecolor{grid}{HTML}{DCE5EC}
+\definecolor{shirt}{HTML}{2458B5}
+\definecolor{skin}{HTML}{AE5B3F}
+\definecolor{sun}{HTML}{FFE7A3}
+\definecolor{shade}{HTML}{70372D}
+\newcommand{\BeginGuide}{%
+  \pagestyle{fancy}\fancyhf{}
+  \fancyhead[L]{\sffamily\color{bfAccent}\bfseries FAUJA\enspace\mdseries Community Edition}
+  \fancyhead[R]{\small\sffamily\color{bfGris}\Edition\enspace/\enspace\VersionFAUJA}
+  \fancyfoot[L]{\small\sffamily\color{sea}\BookName}
+  \fancyfoot[R]{\small\sffamily\bfseries\color{bfAccent}\thepage\quad/\quad3}
+  \renewcommand{\headrulewidth}{0pt}\sffamily\color{ink}\raggedright
+  \fontsize{12}{16}\selectfont\setlength{\parskip}{6pt}\setlength{\parindent}{0pt}
+  \renewcommand{\bfCodeListingHook}{\lstset{xleftmargin=7pt,xrightmargin=7pt,
+    aboveskip=7pt,belowskip=8pt,basicstyle=\ttfamily\small\color{ink}}}}
+\newcommand{\GuideTitle}[2]{%
+  {\small\sffamily\bfseries\color{sea}#1\par}
+  {\sffamily\bfseries\fontsize{23}{26}\selectfont #2\par}\vspace{3pt}}
+\newcommand{\GuideStep}[2]{%
+  \par\smallskip\noindent
+  {\large\bfseries\color{bfAccent}#1\quad #2}\par\nobreak}
+\newcommand{\Control}[1]{\textbf{\textcolor{bfAccent}{#1}}}
+\newcommand{\Tip}[2]{%
+  \begin{tcolorbox}[enhanced,colback=frost,colframe=sea,
+   boxrule=0pt,leftrule=2.2pt,arc=1.5pt,left=7pt,right=7pt,top=6pt,bottom=6pt]
+  \raggedright\fontsize{10.5}{13}\selectfont\textbf{\textcolor{sea}{#1}}\enspace #2\end{tcolorbox}}
+
+% Original vector illustration. Coordinates are local to a 4 x 3 photo frame.
+\newcommand{\Portrait}{%
+  \fill[ink] (1.3,1.08) .. controls (1.02,1.52) and (1.15,2.52) .. (1.69,2.64)
+   .. controls (2.3,2.87) and (2.92,2.34) .. (2.75,1.59)
+   .. controls (2.95,1.42) and (2.93,1.08) .. (2.55,.92) -- cycle;
+  \fill[shirt] (.58,-.06) .. controls (.78,.92) and (1.14,.86) .. (1.75,1.08)
+   -- (2.28,1.08) .. controls (2.77,.85) and (3.3,.99) .. (3.48,-.06) -- cycle;
+  \fill[cream] (1.51,.99) .. controls (1.52,.40) and (2.48,.40) .. (2.49,.99)
+    -- (2.27,1.1) -- (1.75,1.1) -- cycle;
+  \fill[skin] (1.77,1.42) -- (1.72,1.04) -- (1.61,1)
+   .. controls (1.68,.54) and (2.32,.54) .. (2.39,1)
+   -- (2.26,1.06) -- (2.22,1.47) -- cycle;
+  \fill[shade] (1.76,1.37) -- (1.74,1.16) .. controls (1.92,.96) and
+    (2.17,1.17) .. (2.23,1.34) -- cycle;
+  \fill[skin] (1.53,1.78) circle (.14) (2.48,1.78) circle (.14);
+  \fill[skin] (2,1.86) ellipse (.51 and .65);
+  \fill[ink] (1.45,1.83) .. controls (1.89,2.02) and (2.01,2.36) .. (2.06,2.4)
+   .. controls (2.16,2.22) and (2.37,2.03) .. (2.57,2.02)
+   -- (2.51,2.47) -- (2.09,2.62) -- (1.48,2.45) -- cycle;
+  \fill[ink] (1.8,1.88) circle (.035) (2.22,1.88) circle (.035);
+  \draw[shade,line width=.65pt,line cap=round] (1.99,1.86) -- (1.94,1.69) -- (2.01,1.69);
+  \draw[cream,line width=.85pt,line cap=round] (1.88,1.53) .. controls
+    (1.96,1.44) and (2.07,1.44) .. (2.16,1.55);
+  \fill[cream] (1.43,1.59) circle (.055) (2.57,1.59) circle (.055);
+  \draw[cream!75!white,line width=.7pt] (1.2,0) -- (1.29,.49) (2.87,0) -- (2.8,.49);
+  \fill[coral] (2.47,.31) circle (.11);
+  \fill[sun] (2.47,.31) circle (.046);}
+\newcommand{\Photo}[1]{%
+  \begin{scope}
+  \clip[rounded corners=5pt] (0,0) rectangle (4,3);
+  \ifcase#1
+    \fill[sky] (0,0) rectangle (4,3);
+    \fill[sun] (.71,2.32) circle (.37);
+    \fill[sea!64!white] (0,1.23) -- (.9,1.92) -- (1.88,1.08) -- (3.44,2.31)
+      -- (4,1.8) -- (4,0) -- (0,0) -- cycle;
+    \fill[rock] (0,1.17) .. controls (1,.61) and (3,1.66) .. (4,1.51) -- (4,0) -- (0,0) -- cycle;
+  \or
+    \fill[white] (0,0) rectangle (4,3);
+    \foreach \x in {0,...,7}{\foreach \y in {0,...,5}{
+       \fill[grid] (\x*.5,\y*.5) rectangle ++(.25,.25)
+          (\x*.5+.25,\y*.5+.25) rectangle ++(.25,.25);}}
+    \draw[grid] (0,0) rectangle (4,3);
+  \or
+    \fill[cream] (0,0) rectangle (4,3);
+    \fill[coral] (3.34,2.35) circle (.38);
+    \fill[coral!55!cream] (0,.5) -- (0,1.1) -- (.7,1.9) -- (1.9,1.13) --
+       (3.13,1.83) -- (4,1.1) -- (4,0) -- (0,0) -- cycle;
+    \fill[coral] (0,1.35) .. controls (.55,1.62) and (2.41,.2) .. (4,1.21) -- (4,0) -- (0,0) -- cycle;
+  \fi
+  \Portrait
+  \end{scope}}
+\newcommand{\Compare}[4]{%
+  \par\noindent\makebox[\linewidth][c]{\begin{tikzpicture}[x=1.2cm,y=1.2cm]
+  \Photo{#1}
+  \begin{scope}[xshift=6.9cm]\Photo{#2}\end{scope}
+  \draw[sea,line width=1.4pt,line cap=round,line join=round]
+    (4.39,1.5) -- (5.28,1.5) (4.99,1.8) -- (5.28,1.5) -- (4.99,1.2);
+  \node[font=\sffamily\small\bfseries,text=ink] at (2,-.33){#3};
+  \node[font=\sffamily\small\bfseries,text=ink] at (7.75,-.33){#4};
+  \end{tikzpicture}}\par}
+\newcommand{\ScriptDiagram}[5]{%
+  \par\noindent\makebox[\linewidth][c]{\begin{tikzpicture}[x=1cm,y=1cm]
+   \fill[bfNoteBg,rounded corners=4pt] (0,0) rectangle (11.7,3.8);
+   \node[anchor=west,text=bfAccent,font=\bfseries\ttfamily] at (.3,3.2){#4:};
+   \node[anchor=west,text=ink,font=\ttfamily] at (1.1,2.33){.TYPE: #5};
+   \node[anchor=west,text=ink,font=\ttfamily] at (1.1,1.47){.SOURCE: "photo.jpg"};
+   \node[anchor=west,text=ink,font=\ttfamily] at (1.1,.61){.INDEX: 1};
+   \foreach \y/\x/\label in {2.33/4.55/{#1},1.47/5.65/{#2},.61/3.3/{#3}}{
+     \draw[sea!75,line width=.55pt] (\x,\y) -- (6.14,\y);
+     \fill[sea] (6.14,\y) circle (.045);
+     \node[anchor=west,text=sea,font=\small\sffamily\bfseries] at (6.27,\y){\label};}
+   \end{tikzpicture}}\par}

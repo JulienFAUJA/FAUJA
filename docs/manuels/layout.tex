@@ -1,0 +1,36 @@
+\usepackage{code-listings}
+\usepackage{theme-technique}
+\input{index-\Edition.tex}
+\hypersetup{colorlinks=true,linkcolor=bfAccent,urlcolor=bfAccent,
+  pdftitle={FAUJA | \BookName\space | \VersionFAUJA},pdfauthor={FAUJA},
+  bookmarksopen=true,bookmarksopenlevel=0,bookmarksnumbered=true}
+\ifbookforgeenglish\babelprovide[import,main]{english}\fi
+\livreTitre{FAUJA}
+\livreSousTitre{\BookName\\[1em]
+  \large\upshape\bfLibelle{Multilingual scripting language}{}{Langage de script multilingue}\\[4pt]
+  \large\bfLibelle{Tutorials and reference}{}{Ateliers et référence}}
+\livreAuteur{\textnormal{\sffamily\bfseries \Edition\quad\textcolor{bfAccent}{/}\quad \VersionFAUJA}}
+\renewcommand{\cleardoublepage}{\clearpage}
+\lstdefinelanguage{Fauja}{morestring=[b]",morecomment=[l]{\#},morekeywords={SI,IF,SET,UPPER,LOWER,MAJUSCULE,MINUSCULE,DISPLAY,AFFICHER,SEARCH,CHERCHER,WRITE,ECRIRE,MOVE,DEPLACER,SUM,SOMME}}
+\renewcommand{\bfCodeExtraitNeedspace}{5\baselineskip}
+\renewcommand{\bfCodeListingHook}{\lstset{xleftmargin=5pt,xrightmargin=5pt,aboveskip=9pt,belowskip=9pt}}
+\newcommand{\SmallTitle}[1]{\par\Needspace{4\baselineskip}\medskip{\bfseries\color{bfAccent}#1\par}\nobreak}
+\newcommand{\VerbTitle}[2]{%
+  \clearpage\phantomsection\addcontentsline{toc}{section}{#1}\markboth{#1}{#1}%
+  {\small\sffamily\color{bfGris}FAUJA\quad/\quad\Edition\hfill\MakeUppercase{#2}\par}%
+  {\Large\ttfamily\bfseries\color{bfAccent}#1\par}\nobreak
+  {\color{bfAccent}\hrule height 1pt}\medskip}
+\newcommand{\FieldRow}[3]{%
+  \par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}
+  \raggedright\footnotesize{\ttfamily\bfseries\color{bfAccent}#1}\quad
+  {\sffamily\color{black!72}#2}\par #3\end{minipage}\par}
+\newcommand{\OpenManual}{%
+  \frontmatter\pageTitre\tableMatieres\mainmatter
+  \fancyhead[LE,RO]{\sffamily\small\color{bfAccent}\hyperref[contents]{FAUJA}\quad/\quad\Edition\hfill\textcolor{bfGris}{\nouppercase{\leftmark}}}
+  \renewcommand{\chaptermark}[1]{\markboth{##1}{##1}}%
+  \setlength{\parskip}{5pt}\raggedright
+}
+\newcommand{\Reference}{%
+  \clearpage\small\raggedright\setlength{\parskip}{3pt}%
+  \input{catalog-\Edition.tex}}
+\AddToHook{cmd/tableofcontents/before}{\phantomsection\label{contents}}

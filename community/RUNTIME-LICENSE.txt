@@ -1,0 +1,95 @@
+FAUJA Community Edition — Licence gratuite du moteur propriétaire
+Version 1.0 · 26 décembre 2026 · JulienFAUJA
+English version below
+
+1. Objet et titulaire
+JulienFAUJA, titulaire des droits sur le moteur, vous accorde la présente
+autorisation dès réception du moteur. Elle porte uniquement sur les composants
+compilés FHUD, FHUD Theme et SoftHUB du paquet fauja-ide-runtime livré avec
+cette licence. La propriété du moteur reste à son titulaire.
+
+2. Usage gratuit
+Vous pouvez, dans le monde entier et sans redevance, installer, copier et
+exécuter le moteur sur vos appareils, y compris au travail, pour utiliser,
+enseigner, tester et développer FAUJA Community Edition, ses extensions et ses
+versions modifiées, y compris les forks. Vous pouvez distribuer ou vendre vos
+scripts, extensions et résultats sans redevance sur le moteur. Cette permission
+n’accorde aucun droit sur les contenus de tiers que vous utiliseriez.
+
+3. Partage
+Vous pouvez transmettre gratuitement le paquet binaire intégral et intact
+avec FAUJA Community Edition ou une version modifiée, ou comme dépendance
+distincte destinée à ce seul usage. Conservez cette licence, les crédits et
+les mentions des tiers. Chaque destinataire reçoit directement ces mêmes
+droits du titulaire. Indiquez clairement qu’une version modifiée de FAUJA
+est indépendante. Aucun soutien officiel ni droit sur les marques n’est acquis.
+
+4. Limites
+Tout autre usage du moteur, notamment sa vente séparée, son intégration à
+un produit sans rapport avec FAUJA Community Edition, la diffusion d’une
+version modifiée du moteur ou de ses sources, nécessite un accord distinct du
+titulaire. Ces limites ne s’appliquent qu’au moteur. Elles ne restreignent
+aucun droit impératif, y compris de sauvegarde, d’étude, de test, de correction
+ou d’interopérabilité, dans les conditions de la loi applicable.
+
+5. Licences indépendantes
+Les sources FAUJA visées par la notice LICENSE restent modifiables et
+redistribuables selon la MPL 2.0. Chaque auteur conserve ses propres droits.
+Cette licence ne couvre ni les SDK complets, ni Modux, ni Modux 3D.
+Les composants tiers restent soumis à leurs propres licences, qui prévalent
+pour ces composants. Vous pouvez remplacer les bibliothèques LGPL par des
+versions modifiées compatibles et effectuer l’ingénierie inverse nécessaire
+au débogage de ces modifications. La police Orbitron relève de la SIL OFL.
+
+6. Durée et garanties
+Cette autorisation vaut pour la durée de protection de la version reçue
+tant que vous respectez ces conditions. Un changement de licence ultérieur
+ne la retire pas. Le moteur est fourni en l’état sans engagement de support
+ou de mise à jour. Les droits et garanties impératifs demeurent applicables.
+Pour une autre utilisation, contactez JulienFAUJA via le dépôt officiel.
+
+FAUJA Community Edition — Free proprietary runtime license
+Version 1.0 · 26 December 2026 · JulienFAUJA
+
+1. Scope and ownership
+JulienFAUJA, the runtime rights holder, grants you this permission upon
+receipt of the runtime. It covers only the compiled FHUD, FHUD Theme and
+SoftHUB components in the fauja-ide-runtime package supplied with this
+license. The rights holder retains ownership of the runtime.
+
+2. Free use
+You may install, copy and run the runtime worldwide, without royalties, on
+your devices, including at work, to use, teach, test and develop FAUJA
+Community Edition, its extensions and modified versions, including forks.
+You may distribute or sell your scripts, extensions and results without
+paying runtime royalties. This grants no rights in third-party content.
+
+3. Sharing
+You may redistribute the complete, unchanged binary package free of charge
+with FAUJA Community Edition or a modified version, or as a separate
+dependency solely for that purpose. Keep this license, credits and third-party
+notices. Each recipient receives these rights directly from the rights holder.
+Clearly identify modified FAUJA releases as independent. No endorsement or
+trademark license is granted.
+
+4. Limits
+Other uses of the runtime, including selling it separately, incorporating it
+into an unrelated product, or distributing a modified runtime or its source,
+require separate permission from the rights holder. These limits apply only
+to the runtime. They do not restrict mandatory rights, including backup,
+study, testing, correction or interoperability under applicable law.
+
+5. Independent licenses
+FAUJA sources identified in LICENSE remain modifiable and redistributable
+under MPL 2.0. Each author retains their rights. This license excludes the
+full SDKs, Modux and Modux 3D. Third-party licenses govern their respective
+components and take precedence for those components. You may replace LGPL
+libraries with compatible modified versions and reverse engineer to debug
+such modifications. The Orbitron font is licensed under the SIL OFL.
+
+6. Term and warranties
+Permission lasts for the term of protection of the version received while
+you comply with these conditions. Future license changes do not withdraw it.
+The runtime is provided as is without a support or update commitment.
+Mandatory rights and warranties remain unaffected. Contact JulienFAUJA
+through the official repository for other uses.

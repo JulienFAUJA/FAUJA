@@ -1,0 +1,119 @@
+# SPDX-License-Identifier: MPL-2.0
+id = "FRAMES"
+version = "1.0.0"
+api = 1
+entry = "main.py"
+permissions = []
+requires = []
+
+[[verbs]]
+name = "FRAME"
+attributes = ["TEXT"]
+
+[translations.fr]
+name = "Cadres"
+description = "Créez une étiquette à partir d’un prénom."
+help = "Ajoute des crochets autour d’un texte."
+tutorial = "Essayez\nENCADRER:\n    .TEXTE: \"Ada\"\nRésultat · [Ada]"
+
+[translations.fr.verbs.FRAME]
+keyword = "ENCADRER"
+description = "Ajoute des crochets autour d’un texte."
+help = "Donnez le texte à encadrer. Sans texte, vous obtenez []."
+tutorial = "ENCADRER:\n    .TEXTE: \"Ada\""
+
+[translations.fr.verbs.FRAME.attributes.TEXT]
+keyword = "TEXTE"
+description = "Texte à placer entre les crochets."
+help = "Entourez le texte de guillemets."
+tutorial = ".TEXTE: \"Ada\" → [Ada]"
+
+[translations.en]
+name = "Frames"
+description = "Make a label from a first name."
+help = "Wraps text in square brackets."
+tutorial = "Try\nFRAME:\n    .TEXT: \"Ada\"\nResult · [Ada]"
+
+[translations.en.verbs.FRAME]
+keyword = "FRAME"
+description = "Wraps text in square brackets."
+help = "Supply the text to wrap. Without text you get []."
+tutorial = "FRAME:\n    .TEXT: \"Ada\""
+
+[translations.en.verbs.FRAME.attributes.TEXT]
+keyword = "TEXT"
+description = "Text to put inside the brackets."
+help = "Enclose the text in double quotes."
+tutorial = ".TEXT: \"Ada\" → [Ada]"
+
+[translations.ja]
+name = "角括弧"
+description = "名前からラベルを作成します。"
+help = "文字列を角括弧で囲みます。"
+tutorial = "入力例\n囲む:\n    .テキスト: \"Ada\"\n結果 · [Ada]"
+
+[translations.ja.verbs.FRAME]
+keyword = "囲む"
+description = "文字列を角括弧で囲みます。"
+help = "囲みたい文字列を指定します。省略すると [] を返します。"
+tutorial = "囲む:\n    .テキスト: \"Ada\""
+
+[translations.ja.verbs.FRAME.attributes.TEXT]
+keyword = "テキスト"
+description = "角括弧の中に入れる文字列です。"
+help = "文字列を半角の二重引用符で囲みます。"
+tutorial = ".テキスト: \"Ada\" → [Ada]"
+
+[translations.es]
+name = "Corchetes"
+description = "Crea una etiqueta a partir de un nombre."
+help = "Coloca un texto entre corchetes."
+tutorial = "Prueba\nENMARCAR:\n    .TEXTO: \"Ada\"\nResultado · [Ada]"
+
+[translations.es.verbs.FRAME]
+keyword = "ENMARCAR"
+description = "Coloca un texto entre corchetes."
+help = "Indica el texto. Si lo omites, obtendrás []."
+tutorial = "ENMARCAR:\n    .TEXTO: \"Ada\""
+
+[translations.es.verbs.FRAME.attributes.TEXT]
+keyword = "TEXTO"
+description = "Texto que se coloca entre los corchetes."
+help = "Escribe el texto entre comillas dobles."
+tutorial = ".TEXTO: \"Ada\" → [Ada]"
+
+[translations.nl]
+name = "Blokhaken"
+description = "Maak een label van een voornaam."
+help = "Zet tekst tussen blokhaken."
+tutorial = "Probeer\nOMSLUITEN:\n    .TEKST: \"Ada\"\nResultaat · [Ada]"
+
+[translations.nl.verbs.FRAME]
+keyword = "OMSLUITEN"
+description = "Zet tekst tussen blokhaken."
+help = "Geef de tekst op. Zonder tekst krijg je []."
+tutorial = "OMSLUITEN:\n    .TEKST: \"Ada\""
+
+[translations.nl.verbs.FRAME.attributes.TEXT]
+keyword = "TEKST"
+description = "Tekst tussen de blokhaken."
+help = "Zet de tekst tussen dubbele aanhalingstekens."
+tutorial = ".TEKST: \"Ada\" → [Ada]"
+
+[translations.sv]
+name = "Hakparenteser"
+description = "Skapa en etikett av ett förnamn."
+help = "Sätter hakparenteser runt en text."
+tutorial = "Prova\nRAMA_IN:\n    .TEXT: \"Ada\"\nResultat · [Ada]"
+
+[translations.sv.verbs.FRAME]
+keyword = "RAMA_IN"
+description = "Sätter hakparenteser runt en text."
+help = "Ange texten. Om du utelämnar den får du []."
+tutorial = "RAMA_IN:\n    .TEXT: \"Ada\""
+
+[translations.sv.verbs.FRAME.attributes.TEXT]
+keyword = "TEXT"
+description = "Texten som ska stå mellan hakparenteserna."
+help = "Skriv texten inom dubbla citattecken."
+tutorial = ".TEXT: \"Ada\" → [Ada]"

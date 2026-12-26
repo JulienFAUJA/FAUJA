@@ -1,0 +1,37 @@
+\documentclass[11pt,openany]{book}
+\usepackage[langue=en]{bookforge}
+\def\Edition{EN}
+\def\BookName{Getting started}
+\input{welcome.tex}
+\begin{document}
+\BeginGuide
+\GuideTitle{YOUR FIRST PROJECT}{Cut out a person}
+Keep the person and remove the scenery. You can then place the portrait on a background of your choice.
+\Compare{0}{1}{Original photo}{Cutout}
+\GuideStep{1}{Open FAUJA}
+Open \Control{Installer-FAUJA.exe} and choose \Control{English}. To see the video before installing, click \Control{Watch the demo}, then \Control{Back to options}. Select \Control{FAUJA IDE} and \Control{MediaPipe Pose}. Review the licenses, accept the free runtime license and click \Control{Install}, then \Control{Open FAUJA}. Next time, open \Control{FAUJA.exe} to return to the editor.
+\GuideStep{2}{Choose a photo}
+Open the \Control{Scripts} menu, choose \Control{Cut out a person…} and select a photo on your computer. To try the supplied photo, choose \Control{Try the sample portrait} instead.
+\vfill
+\Tip{For your first try}{Choose a well-lit photo of one person with their shoulders visible. Look for a background that contrasts with their clothing.}
+\newpage
+\GuideTitle{IN THE EDITOR}{Run the cutout}
+\GuideStep{3}{Check your selection}
+FAUJA prepares a few lines for you. Your photo’s name will appear in place of \texttt{photo.jpg}. Keep the suggested lines for your first try.
+\ScriptDiagram{What to keep}{Your photo}{The first person}{EXTRACT}{PERSON}
+\GuideStep{4}{Press F5 or click Run}
+FAUJA uses \textbf{MediaPipe Pose} to locate the person. If the tool is missing, FAUJA will ask before installing it. You can accept or wait and try the cutout later. Your photo stays on your computer.
+
+Keep \Control{Installer-FAUJA.exe} to install extensions offline. You can find them under \Control{Extensions…} in the \Control{Scripts} menu.
+\vfill
+\Tip{More than one person?}{FAUJA numbers the people it finds from left to right. To try the second person, change the 1 on the \texttt{.INDEX} line to 2 and run the cutout again.}
+\newpage
+\GuideTitle{YOUR RESULT}{Keep your portrait}
+\GuideStep{5}{Compare both images}
+A window opens when the cutout is ready. Compare the hair and shoulders with the original. If parts are missing, try a photo with a plainer background. The checkerboard below represents transparency.
+\Compare{1}{2}{Transparent background}{Example of a new scene}
+\GuideStep{6}{Save a copy}
+Click \Control{Save PNG}. Choose a folder and an easy-to-find name such as \texttt{portrait.png}. Open the copy to check the result. Some apps display transparent areas in white.
+\vfill
+\Tip{Want a different scene?}{Keep your transparent PNG. Back in the editor, open \textbf{Scripts}, click \textbf{Choose background…} and select an image. Check the \texttt{.BACKGROUND} line, press \textbf{F5} and save the result under a different name.}
+\end{document}

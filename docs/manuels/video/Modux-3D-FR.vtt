@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.706
+Cherchons les images sans détection VISAGE_MASCULIN.
+
+00:00:04.706 --> 00:00:08.133
+Ctrl + Entrée lance l’analyse locale avec NudeNet.
+
+00:00:08.133 --> 00:00:10.889
+Les trois images passent ce premier filtre.
+
+00:00:10.889 --> 00:00:17.167
+Choisissez VISAGE_FEMININ puis appuyez sur Entrée.
+
+00:00:17.167 --> 00:00:23.944
+Une détection sur les deux suffit. Le portrait reste affiché.
+
+00:00:23.944 --> 00:00:29.833
+Les deux classes sur la même image ? Aucun résultat ici.
+
+00:00:29.833 --> 00:00:33.383
+SANS VISAGE_FEMININ écarte le portrait de la sélection.
+
+00:00:33.383 --> 00:00:36.833
+Les deux paysages restent. Aucun fichier supprimé.

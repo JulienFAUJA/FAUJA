@@ -1,0 +1,25 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.fja text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.tex text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# Preserve the upstream license verbatim, including its original spacing.
+community/LICENSE whitespace=-blank-at-eol
+*.pdf binary
+*.mp4 binary
+*.vtt text eol=lf
+*.cs text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
+*.pyz binary

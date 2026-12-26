@@ -1,0 +1,36 @@
+name: Bug report · Anomalie
+description: Help us reproduce a problem · Aidez-nous à reproduire un problème
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For sensitive reports, follow SECURITY.md. Leave out personal photos and private details.
+        Pour tout signalement sensible, consultez SECURITY.md. Retirez les photos personnelles et les informations privées.
+  - type: input
+    id: environment
+    attributes:
+      label: FAUJA version and device · Version de FAUJA et appareil
+      placeholder: FAUJA vX.Y.ZbN, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do? · Quelles actions avez-vous effectuées ?
+      description: Include the buttons or commands you used. Précisez les boutons ou les commandes utilisés.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result · Résultat attendu
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result · Résultat obtenu
+      description: Remove secrets and personal paths. Masquez les secrets et les chemins personnels.
+    validations:
+      required: true

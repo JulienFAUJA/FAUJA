@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.539
+Search Photos for images without a FACE_MALE detection.
+
+00:00:04.539 --> 00:00:10.244
+Press Ctrl + Enter to run NudeNet locally.
+
+00:00:10.244 --> 00:00:12.944
+All three images match the first filter.
+
+00:00:12.944 --> 00:00:18.667
+Set the filter to FACE_FEMALE and press Enter.
+
+00:00:18.667 --> 00:00:24.167
+Either detection is enough. The portrait stays in the gallery.
+
+00:00:24.167 --> 00:00:29.500
+Both classes in the same image? No matches in this folder.
+
+00:00:29.500 --> 00:00:32.550
+WITHOUT FACE_FEMALE removes the portrait from the selection.
+
+00:00:32.550 --> 00:00:35.500
+Both landscapes remain. No files were deleted.
