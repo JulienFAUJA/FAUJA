@@ -6,9 +6,9 @@
 
 **Write code in your language. Cut out your first portrait.**
 
-[**↓ Download for Windows x64**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[Quick start · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Watch Modux 3D in 36 seconds](docs/manuels/video/Modux-3D-EN.mp4)
+[**↓ Download for Windows x64**](https://github.com/JulienFAUJA/FAUJA/releases/latest/download/Installer-FAUJA.exe)　·　[Quick start · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Watch Modux 3D in 36 seconds](docs/manuels/video/Modux-3D-EN.mp4)
 
-[MPL 2.0](LICENSE)　·　[Releases](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[Releases](https://github.com/JulienFAUJA/FAUJA/releases)
 
 </div>
 
@@ -66,4 +66,4 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 You can modify and redistribute the covered sources under MPL 2.0. The proprietary IDE runtime is free to use with FAUJA and its forks.
 
-[MPL 2.0](LICENSE) · [Runtime license](community/RUNTIME-LICENSE.txt) · [Development](community/README.md) · [Qt sources](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)
+[MPL 2.0](LICENSE) · [Runtime license](community/RUNTIME-LICENSE.txt) · [Development](community/README.md) · [Qt sources](https://github.com/JulienFAUJA/FAUJA/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

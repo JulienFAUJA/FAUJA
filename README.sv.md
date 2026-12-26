@@ -6,9 +6,9 @@
 
 **Programmera på svenska och frilägg ditt första porträtt.**
 
-[**↓ Hämta för Windows x64**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[Snabbguide på engelska · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Se Modux 3D på 36 sekunder](docs/manuels/video/Modux-3D-EN.mp4)
+[**↓ Hämta för Windows x64**](https://github.com/JulienFAUJA/FAUJA/releases/latest/download/Installer-FAUJA.exe)　·　[Snabbguide på engelska · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Se Modux 3D på 36 sekunder](docs/manuels/video/Modux-3D-EN.mp4)
 
-[MPL 2.0](LICENSE)　·　[Utgåvor](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[Utgåvor](https://github.com/JulienFAUJA/FAUJA/releases)
 
 </div>
 
@@ -66,4 +66,4 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 Du får ändra och sprida den berörda källkoden enligt MPL 2.0. Redigerarens proprietära körmiljö är gratis att använda med FAUJA och modifierade versioner.
 
-[MPL 2.0](LICENSE) · [Licens för körmiljön](community/RUNTIME-LICENSE.txt) · [Utveckling](community/README.md) · [Källkod till Qt](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)
+[MPL 2.0](LICENSE) · [Licens för körmiljön](community/RUNTIME-LICENSE.txt) · [Utveckling](community/README.md) · [Källkod till Qt](https://github.com/JulienFAUJA/FAUJA/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

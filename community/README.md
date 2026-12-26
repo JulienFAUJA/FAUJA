@@ -4,9 +4,9 @@
 
 ## Windows
 
-**From source.** The [language exercise](#try-a-file-collision) works with Python alone. The original IDE also needs a separate compiled runtime. Use CPython 3.14 on Windows x64. Download the matching wheel from the [release](https://github.com/JulienFAUJA/FAUJA-Community/releases/tag/v6.134.2b629) under the [free proprietary runtime license](RUNTIME-LICENSE.txt). You can edit the open sources and [translations](../src/IDE/locales) without it.
+**From source.** The [language exercise](#try-a-file-collision) works with Python alone. The original IDE also needs a separate compiled runtime. Use CPython 3.14 on Windows x64. Download the matching wheel from the [release](https://github.com/JulienFAUJA/FAUJA/releases/tag/v6.134.2b629) under the [free proprietary runtime license](RUNTIME-LICENSE.txt). You can edit the open sources and [translations](../src/IDE/locales) without it.
 
-**Depuis les sources.** [L’exercice sur les fichiers](#simuler-un-conflit-de-fichiers) fonctionne avec Python seul. L’IDE d’origine utilise aussi un moteur compilé distinct. Utilisez CPython 3.14 pour Windows x64. Téléchargez le moteur de [cette version](https://github.com/JulienFAUJA/FAUJA-Community/releases/tag/v6.134.2b629) sous [licence propriétaire gratuite](RUNTIME-LICENSE.txt). Vous pouvez déjà modifier les sources et les [traductions](../src/IDE/locales).
+**Depuis les sources.** [L’exercice sur les fichiers](#simuler-un-conflit-de-fichiers) fonctionne avec Python seul. L’IDE d’origine utilise aussi un moteur compilé distinct. Utilisez CPython 3.14 pour Windows x64. Téléchargez le moteur de [cette version](https://github.com/JulienFAUJA/FAUJA/releases/tag/v6.134.2b629) sous [licence propriétaire gratuite](RUNTIME-LICENSE.txt). Vous pouvez déjà modifier les sources et les [traductions](../src/IDE/locales).
 
 ### Run the IDE locally · Lancer l’IDE en local
 
