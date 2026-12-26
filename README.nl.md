@@ -8,7 +8,7 @@
 
 [**↓ Downloaden voor Windows x64**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[Snelstartgids in het Engels · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Bekijk Modux 3D in 36 seconden](docs/manuels/video/Modux-3D-EN.mp4)
 
-`v6.134.2b629`　·　[MPL 2.0](LICENSE)　·　[Releases](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[Releases](https://github.com/JulienFAUJA/FAUJA-Community/releases)
 
 </div>
 

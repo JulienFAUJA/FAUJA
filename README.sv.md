@@ -8,7 +8,7 @@
 
 [**↓ Hämta för Windows x64**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[Snabbguide på engelska · PDF](docs/manuels/Start-EN.pdf)　·　[▶ Se Modux 3D på 36 sekunder](docs/manuels/video/Modux-3D-EN.mp4)
 
-`v6.134.2b629`　·　[MPL 2.0](LICENSE)　·　[Utgåvor](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[Utgåvor](https://github.com/JulienFAUJA/FAUJA-Community/releases)
 
 </div>
 

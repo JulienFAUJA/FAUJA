@@ -8,7 +8,7 @@
 
 [**↓ Windows x64 版をダウンロード**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[入門ガイド（英語） · PDF](docs/manuels/Start-EN.pdf)　·　[▶ 36 秒で見る Modux 3D](docs/manuels/video/Modux-3D-EN.mp4)
 
-`v6.134.2b629`　·　[MPL 2.0](LICENSE)　·　[リリース](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[リリース](https://github.com/JulienFAUJA/FAUJA-Community/releases)
 
 </div>
 

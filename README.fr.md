@@ -8,7 +8,7 @@
 
 [**↓ Télécharger pour Windows x64**](https://github.com/JulienFAUJA/FAUJA-Community/releases/latest/download/Installer-FAUJA.exe)　·　[Guide de démarrage · PDF](docs/manuels/Demarrer-FR.pdf)　·　[▶ Voir Modux 3D en 36 s](docs/manuels/video/Modux-3D-FR.mp4)
 
-`v6.134.2b629`　·　[MPL 2.0](LICENSE)　·　[Versions](https://github.com/JulienFAUJA/FAUJA-Community/releases)
+[MPL 2.0](LICENSE)　·　[Versions](https://github.com/JulienFAUJA/FAUJA-Community/releases)
 
 </div>
 
