@@ -1,4 +1,4 @@
-# FAUJA Community Edition
+# FAUJA
 
 [English](#try-a-file-collision) · [Français](#simuler-un-conflit-de-fichiers) · [Windows](#windows)
 

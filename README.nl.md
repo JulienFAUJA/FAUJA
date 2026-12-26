@@ -2,7 +2,7 @@
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [日本語](README.ja.md) · **Nederlands** · [Svenska](README.sv.md)
 
-# FAUJA · Community Edition
+# FAUJA
 
 **Programmeer in het Nederlands en maak je eerste portret vrijstaand.**
 
@@ -40,7 +40,7 @@ Wijzig de zin tussen aanhalingstekens in het welkomstvoorbeeld en druk op **F5**
 
 ## [▶ Bekijk Modux 3D in 36 seconden](docs/manuels/video/Modux-3D-EN.mp4)
 
-In de Engelstalige video filtert Modux 3D drie afbeeldingen met NudeNet. Modux 3D is een commerciële toepassing. Modux en NudeNet zitten niet in het installatiepakket van de Community Edition.
+In de Engelstalige video filtert Modux 3D drie afbeeldingen met NudeNet. Modux 3D is een commerciële toepassing. Modux en NudeNet zitten niet in het installatiepakket van FAUJA.
 
 [Ondertiteling](docs/manuels/video/Modux-3D-EN.vtt) · [Galerij](docs/manuels/video/Photos) · [Bronvermelding](docs/manuels/video/CREDITS.txt)
 
@@ -64,6 +64,6 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 ## Broncode en licenties
 
-Je mag de gedekte broncode onder de MPL 2.0 wijzigen en verspreiden. De gesloten runtime van de editor is gratis te gebruiken met FAUJA Community Edition en aangepaste versies ervan.
+Je mag de gedekte broncode onder de MPL 2.0 wijzigen en verspreiden. De gesloten runtime van de editor is gratis te gebruiken met FAUJA en aangepaste versies ervan.
 
 [MPL 2.0](LICENSE) · [Licentie van de runtime](community/RUNTIME-LICENSE.txt) · [Ontwikkelen](community/README.md) · [Broncode van Qt](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

@@ -1,8 +1,8 @@
-# FAUJA Community Edition changelog
+# FAUJA changelog
 
 ## v6.134.2b629
 
-- Run FAUJA on Windows with a compiled runtime licensed for free use with Community Edition and its forks.
+- Run FAUJA on Windows with a compiled runtime licensed for free use with FAUJA and its forks.
 - Try the optional MediaPipe portrait cutout. The Modux 3D demo shows NudeNet, which is not included in this installer.
 - Read the illustrated introduction in English, French, Spanish, Japanese, Dutch or Swedish.
 
@@ -26,7 +26,7 @@
 - Start with a portrait cutout and PNG export in the [English](docs/manuels/Start-EN.pdf) or [French](docs/manuels/Demarrer-FR.pdf) quick start.
 - Explore the graphical editor in the Windows preview.
 - Propose a language change or a Python extension through the [contribution guide](CONTRIBUTING.md).
-- Identify original FAUJA source files selected for Community under [MPL 2.0](CONTRIBUTING.md#license-scope). Review third-party terms separately.
+- Identify original FAUJA source files selected for publication under [MPL 2.0](CONTRIBUTING.md#license-scope). Review third-party terms separately.
 
 ## Local prototype · v6.132.0b625
 

@@ -2,7 +2,7 @@
 
 **English** · [Français](README.fr.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md)
 
-# FAUJA · Community Edition
+# FAUJA
 
 **Write code in your language. Cut out your first portrait.**
 
@@ -40,7 +40,7 @@ Change the sentence in quotes in the welcome example and press **F5**. Keywords 
 
 ## [▶ Watch Modux 3D in 36 seconds](docs/manuels/video/Modux-3D-EN.mp4)
 
-In the video, Modux 3D filters three images with NudeNet. Modux 3D is a commercial application. The Community installer excludes Modux and NudeNet.
+In the video, Modux 3D filters three images with NudeNet. Modux 3D is a commercial application. The FAUJA installer excludes Modux and NudeNet.
 
 [Captions](docs/manuels/video/Modux-3D-EN.vtt) · [Gallery](docs/manuels/video/Photos) · [Credits](docs/manuels/video/CREDITS.txt)
 
@@ -64,6 +64,6 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 ## Source and licensing
 
-You can modify and redistribute the covered sources under MPL 2.0. The proprietary IDE runtime is free to use with FAUJA Community Edition and its forks.
+You can modify and redistribute the covered sources under MPL 2.0. The proprietary IDE runtime is free to use with FAUJA and its forks.
 
 [MPL 2.0](LICENSE) · [Runtime license](community/RUNTIME-LICENSE.txt) · [Development](community/README.md) · [Qt sources](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

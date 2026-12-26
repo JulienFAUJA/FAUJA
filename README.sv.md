@@ -2,7 +2,7 @@
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [日本語](README.ja.md) · [Nederlands](README.nl.md) · **Svenska**
 
-# FAUJA · Community Edition
+# FAUJA
 
 **Programmera på svenska och frilägg ditt första porträtt.**
 
@@ -40,7 +40,7 @@ FAUJA är ett flerspråkigt programmeringsspråk. Välj en uppgift i redigeraren
 
 ## [▶ Se Modux 3D på 36 sekunder](docs/manuels/video/Modux-3D-EN.mp4)
 
-I den engelska videon filtrerar Modux 3D tre bilder med NudeNet. Modux 3D är ett kommersiellt program. Modux och NudeNet ingår inte i installationspaketet för Community Edition.
+I den engelska videon filtrerar Modux 3D tre bilder med NudeNet. Modux 3D är ett kommersiellt program. Modux och NudeNet ingår inte i installationspaketet för FAUJA.
 
 [Undertexter](docs/manuels/video/Modux-3D-EN.vtt) · [Galleri](docs/manuels/video/Photos) · [Källor](docs/manuels/video/CREDITS.txt)
 
@@ -64,6 +64,6 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 ## Källkod och licenser
 
-Du får ändra och sprida den berörda källkoden enligt MPL 2.0. Redigerarens proprietära körmiljö är gratis att använda med FAUJA Community Edition och modifierade versioner.
+Du får ändra och sprida den berörda källkoden enligt MPL 2.0. Redigerarens proprietära körmiljö är gratis att använda med FAUJA och modifierade versioner.
 
 [MPL 2.0](LICENSE) · [Licens för körmiljön](community/RUNTIME-LICENSE.txt) · [Utveckling](community/README.md) · [Källkod till Qt](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

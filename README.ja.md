@@ -2,7 +2,7 @@
 
 [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · **日本語** · [Nederlands](README.nl.md) · [Svenska](README.sv.md)
 
-# FAUJA · Community Edition
+# FAUJA
 
 **日本語でコードを書いて、写真から人物を切り抜こう。**
 
@@ -40,7 +40,7 @@ FAUJA は多言語対応のプログラミング言語です。エディター�
 
 ## [▶ 36 秒で見る Modux 3D](docs/manuels/video/Modux-3D-EN.mp4)
 
-英語の動画では、Modux 3D が NudeNet を使って 3 枚の画像を絞り込みます。Modux 3D は商用アプリです。Community 版のインストーラーに Modux と NudeNet は含まれません。
+英語の動画では、Modux 3D が NudeNet を使って 3 枚の画像を絞り込みます。Modux 3D は商用アプリです。FAUJA のインストーラーに Modux と NudeNet は含まれません。
 
 [字幕](docs/manuels/video/Modux-3D-EN.vtt) · [写真](docs/manuels/video/Photos) · [クレジット](docs/manuels/video/CREDITS.txt)
 
@@ -64,6 +64,6 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 ## ソースコードとライセンス
 
-対象のソースコードは MPL 2.0 に従って変更・再配布できます。独自ライセンスの IDE ランタイムは FAUJA Community Edition とその改変版で無料で使えます。
+対象のソースコードは MPL 2.0 に従って変更・再配布できます。独自ライセンスの IDE ランタイムは FAUJA とその改変版で無料で使えます。
 
 [MPL 2.0](LICENSE) · [ランタイムのライセンス](community/RUNTIME-LICENSE.txt) · [開発ガイド](community/README.md) · [Qt のソースコード](https://github.com/JulienFAUJA/FAUJA-Community/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

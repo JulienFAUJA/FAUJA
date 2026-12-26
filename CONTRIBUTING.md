@@ -1,4 +1,4 @@
-# Contributing to FAUJA Community Edition
+# Contributing to FAUJA
 
 [Participer en français](#participer-en-français) · [License scope](#license-scope) · [Security](SECURITY.md)
 
@@ -6,7 +6,7 @@ Use the issue and review forms to share a task you want to complete, a small exa
 
 ## Change the language or editor
 
-Use a fresh copy of the Community sources. To exercise the language tools with Python 3.12 or later, run the following from the root of that copy.
+Use a fresh copy of the FAUJA sources. To exercise the language tools with Python 3.12 or later, run the following from the root of that copy.
 
 ```sh
 python tools/build_community.py
@@ -66,7 +66,7 @@ Utilisez les formulaires de signalement et de revue. Présentez votre objectif, 
 
 ### Modifier le langage ou l’éditeur
 
-Depuis la racine d’une copie des sources Community, lancez les trois commandes indiquées plus haut avec Python 3.12 ou plus récent. La première construit une archive locale, la deuxième doit afficher `BONJOUR, FAUJA !` et la dernière vérifie les outils du langage. Le [guide technique](community/README.md) décrit d’autres essais.
+Depuis la racine d’une copie des sources de FAUJA, lancez les trois commandes indiquées plus haut avec Python 3.12 ou plus récent. La première construit une archive locale, la deuxième doit afficher `BONJOUR, FAUJA !` et la dernière vérifie les outils du langage. Le [guide technique](community/README.md) décrit d’autres essais.
 
 L’éditeur nécessite un [moteur fourni séparément](community/README.md#windows). Une fois le moteur disponible dans votre environnement, lancez `python -m fauja.community_ide` depuis `src/`. Décrivez le parcours graphique et les systèmes testés. Pour un mot-clé, joignez un script et un test par graphie prise en charge. Vérifiez la traduction dans les deux sens.
 
