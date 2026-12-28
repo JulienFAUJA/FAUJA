@@ -64,6 +64,8 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 ## Source and licensing
 
+Local source build: v6.134.2b630. Published installer and Qt source download links remain unchanged.
+
 You can modify and redistribute the covered sources under MPL 2.0. The proprietary IDE runtime is free to use with FAUJA and its forks.
 
 [MPL 2.0](LICENSE) · [Runtime license](community/RUNTIME-LICENSE.txt) · [Development](community/README.md) · [Qt sources](https://github.com/JulienFAUJA/FAUJA/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

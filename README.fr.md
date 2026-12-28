@@ -66,4 +66,6 @@ python dist/FAUJA-Community.pyz --safe-run examples/bonjour.fja
 
 Vous pouvez modifier et redistribuer les sources couvertes sous MPL 2.0. Le moteur propriétaire de l’IDE est gratuit pour FAUJA et ses versions modifiées.
 
+Build local des sources : v6.134.2b630. Les liens de téléchargement publiés restent inchangés.
+
 [MPL 2.0](LICENSE) · [Licence du moteur](community/RUNTIME-LICENSE.txt) · [Développement](community/README.md) · [Sources Qt](https://github.com/JulienFAUJA/FAUJA/releases/download/v6.134.2b629/FAUJA-Qt-Sources-6.12.0.zip)

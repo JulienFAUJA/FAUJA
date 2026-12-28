@@ -286,6 +286,10 @@ def search(prepared, base_dir, check_cancelled):
         _save(name, spec)
         return name
     spec = _resolve(spec)
+    from . import regex_native
+    native_result = regex_native.try_search(spec, source, base_dir, check_cancelled)
+    if native_result is not None:
+        return native_result
     results = []
     for origin, text in _sources(source, base_dir, spec[0] == "FONCTION_PYTHON", check_cancelled):
         for match in _matches(spec, text):

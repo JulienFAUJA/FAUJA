@@ -158,6 +158,23 @@ def make_packs(model, out):
         print(identity, inventory(path), flush=True)
 
 
+def add_native_regex(archive):
+    """Include optional local native binaries and notices, or leave Python fallback."""
+    native_dir = ROOT / "src/FaujaLang/_regex_native_bin"
+    if not native_dir.is_dir():
+        return False
+    names = ("fauja_regex.dll", "libpcre2-8-0.dll",
+             "PCRE2-LICENCE.txt", "PCRE2-COPYING.txt")
+    for name in names:
+        path = native_dir / name
+        if not path.is_file() or path.is_symlink() or path.resolve(strict=True) != path.absolute():
+            raise ValueError(f"Incomplete or unsafe optional regex package: {name}")
+        archive.write(path, "src/FaujaLang/_regex_native_bin/" + name)
+    archive.write(ROOT / "native/regex_native.cpp", "licenses/source/native/regex_native.cpp")
+    archive.write(ROOT / "tools/build_regex_native.py", "licenses/source/tools/build_regex_native.py")
+    return True
+
+
 def assemble(out, base_url):
     with ZipFile(out / "runtime.zip") as base:
         check_ide_runtime(base.namelist())
@@ -198,6 +215,7 @@ def assemble(out, base_url):
                 if Path(item).stem.lower().startswith("modux"):
                     raise ValueError(item)
                 app.write(ROOT / "src" / item, "src/" + item)
+            add_native_regex(app)
             for name in ("examples/bonjour.fja", "examples/modules/FRAMES/module.toml",
                          "examples/modules/FRAMES/main.py"):
                 app.write(ROOT / name, name)

@@ -101,3 +101,29 @@ Les chemins relatifs d’un script partent de son dossier. Dans Modux, ils parte
 Simulation may read file metadata and script dependencies. It cannot confirm permissions, file contents or runtime success. Share only redacted plans. La simulation peut lire des métadonnées et les dépendances d’un script. Elle ne vérifie ni les droits, ni le contenu des fichiers, ni la réussite de l’opération. Masquez les chemins privés avant tout partage.
 
 [Contribution guide · Participer](../CONTRIBUTING.md) · [Security · Sécurité](../SECURITY.md)
+
+## Optional native regex engine · Moteur regex natif facultatif
+
+Windows x64 builds may enable the optional PCRE2 JIT engine. It uses AVX2
+when supported by the CPU and preserves the Python engine as a fallback
+for unsupported patterns, unavailable binaries, Unicode-specific classes,
+empty matches and errors. The portable source archive and other platforms
+do not require native binaries.
+
+On Windows, build with a compatible x64 MinGW-w64 compiler and a licensed
+PCRE2 8-bit Windows DLL. Pass the library and its accompanying licence
+and copying notices explicitly:
+
+    python tools/build_regex_native.py --compiler g++ --pcre2-dll <path-to-dll> --license <path-to-licence> --copying <path-to-copying>
+
+The helper places four files in src/FaujaLang/_regex_native_bin/. They
+are local build products, not source ZIP contents. The Windows assembler
+includes the optional package only when all four files exist.
+Set FAUJA_DISABLE_NATIVE=1 to choose Python. No new FAUJA or Modux syntax,
+and no result projection, is introduced.
+
+Sous Windows x64, compiler le module facultatif avec les fichiers PCRE2
+et leurs mentions de licence. AVX2 est sélectionné seulement si disponible.
+Les autres systèmes, les motifs non compatibles et les erreurs utilisent
+le moteur Python existant. L'archive portable ne contient pas les DLL.
+Aucune syntaxe ni projection des résultats nouvelle n'est introduite.

@@ -41,6 +41,7 @@ FaujaLang/operations.py
 FaujaLang/predicates.py
 FaujaLang/python_imports.py
 FaujaLang/python_runtime.py
+FaujaLang/regex_native.py
 FaujaLang/regex_search.py
 FaujaLang/return_values.py
 FaujaLang/rule_catalog.py

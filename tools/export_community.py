@@ -20,7 +20,8 @@ FIXED_FILES = (
     ".github/PULL_REQUEST_TEMPLATE.md",
     ".github/workflows/community.yml", "README.md", "README.fr.md", "CHANGELOG.md",
     "README.es.md", "README.ja.md", "README.nl.md", "README.sv.md",
-    "tools/prepare_qt_sources.py",
+    "tools/prepare_qt_sources.py", "tools/build_regex_native.py",
+    "native/regex_native.cpp", "tests/test_regex_native.py",
     *(f"docs/screenshots/{lang}-{screen}.png" for lang in ("fr", "en", "es", "ja", "nl", "sv")
       for screen in ("ide", "photo", "setup")),
     "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "LICENSE",

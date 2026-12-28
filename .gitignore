@@ -85,3 +85,6 @@ artifacts/modux-tron-demo/media/*
 !artifacts/modux-tron-demo/tools/
 artifacts/modux-tron-demo/tools/*
 !artifacts/modux-tron-demo/tools/faujaos-three-r128.cjs
+
+# Optional local native regex build
+/src/FaujaLang/_regex_native_bin/

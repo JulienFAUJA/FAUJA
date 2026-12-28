@@ -1,5 +1,9 @@
 # FAUJA changelog
 
+## Local build · v6.134.2b630
+
+- Optional native PCRE2 JIT regex acceleration on Windows x64, with AVX2 when supported. Existing results and Python fallback are preserved; no new query syntax or projection.
+
 ## v6.134.2b629
 
 - Run FAUJA on Windows with a compiled runtime licensed for free use with FAUJA and its forks.
